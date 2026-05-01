@@ -7,6 +7,20 @@
 
 set -e
 
+FAST_MODE=0
+while [ "$#" -gt 0 ]; do
+    case "$1" in
+        --fast|-f)
+            FAST_MODE=1
+            shift
+            ;;
+        *)
+            echo "Usage: $0 [--fast]"
+            exit 1
+            ;;
+    esac
+done
+
 AUTO_TUNER_NAME="auto-tuner.sh"
 
 # ---------------------------------------------
@@ -108,50 +122,95 @@ fi
 check_server
 
 echo ""
-echo "Load test phases:"
-echo "  Phase 1: Warm-up (500 connections)"
-echo "  Phase 2: Medium (2000 connections)"
-echo "  Phase 3: High (5000 connections)"
-echo "  Phase 4: Very High (10000 connections)"
-echo "  Phase 5: Peak (15000 connections)"
-echo "  Phase 6: Cool-down"
-echo ""
-echo "Press Ctrl+C to stop"
-echo ""
+if [ "$FAST_MODE" -eq 1 ]; then
+    echo "Load test phases: FAST mode"
+    echo "  Phase 1: Warm-up (200 connections, 10s)"
+    echo "  Phase 2: Medium (1000 connections, 10s)"
+    echo "  Phase 3: High (2500 connections, 12s)"
+    echo "  Phase 4: Very High (5000 connections, 12s)"
+    echo "  Phase 5: Peak (8000 connections, 15s)"
+    echo "  Phase 6: Cool-down"
+    echo ""
+    echo "Press Ctrl+C to stop"
+    echo ""
 
-echo "--- Phase 1: Warm-up (500 connections, 30s) ---"
-run_wrk 4 500 30s
-sleep 5
+    echo "--- Phase 1: Warm-up (200 connections, 10s) ---"
+    run_wrk 4 200 10s
+    sleep 2
 
-echo "--- Phase 2: Medium (2000 connections, 30s) ---"
-run_wrk 8 2000 30s
-sleep 5
+    echo "--- Phase 2: Medium (1000 connections, 10s) ---"
+    run_wrk 8 1000 10s
+    sleep 2
 
-echo "--- Phase 3: High (5000 connections, 30s) ---"
-run_wrk 8 5000 30s
-sleep 5
+    echo "--- Phase 3: High (2500 connections, 12s) ---"
+    run_wrk 8 2500 12s
+    sleep 2
 
-echo "--- Phase 4: Very High (10000 connections, 30s) ---"
-run_wrk 12 10000 30s
-sleep 5
+    echo "--- Phase 4: Very High (5000 connections, 12s) ---"
+    run_wrk 12 5000 12s
+    sleep 2
 
-echo "--- Phase 5: Peak (15000 connections, 30s) ---"
-run_wrk 12 15000 30s
-sleep 5
+    echo "--- Phase 5: Peak (8000 connections, 15s) ---"
+    run_wrk 12 8000 15s
+    sleep 2
 
-echo "--- Phase 6: Cool-down ---"
-echo ""
+    echo "--- Phase 6: Cool-down ---"
+    echo ""
+    echo "Reducing to 5000 connections..."
+    run_wrk 8 5000 10s
+    sleep 2
 
-echo "Reducing to 8000 connections..."
-run_wrk 8 8000 20s
-sleep 5
+    echo "Reducing to 2000 connections..."
+    run_wrk 4 2000 10s
+    sleep 2
 
-echo "Reducing to 3000 connections..."
-run_wrk 4 3000 20s
-sleep 5
+    echo "Reducing to 200 connections..."
+    run_wrk 2 200 10s
+else
+    echo "Load test phases:"
+    echo "  Phase 1: Warm-up (500 connections)"
+    echo "  Phase 2: Medium (2000 connections)"
+    echo "  Phase 3: High (5000 connections)"
+    echo "  Phase 4: Very High (10000 connections)"
+    echo "  Phase 5: Peak (15000 connections)"
+    echo "  Phase 6: Cool-down"
+    echo ""
+    echo "Press Ctrl+C to stop"
+    echo ""
 
-echo "Reducing to 500 connections..."
-run_wrk 2 500 20s
+    echo "--- Phase 1: Warm-up (500 connections, 30s) ---"
+    run_wrk 4 500 30s
+    sleep 5
+
+    echo "--- Phase 2: Medium (2000 connections, 30s) ---"
+    run_wrk 8 2000 30s
+    sleep 5
+
+    echo "--- Phase 3: High (5000 connections, 30s) ---"
+    run_wrk 8 5000 30s
+    sleep 5
+
+    echo "--- Phase 4: Very High (10000 connections, 30s) ---"
+    run_wrk 12 10000 30s
+    sleep 5
+
+    echo "--- Phase 5: Peak (15000 connections, 30s) ---"
+    run_wrk 12 15000 30s
+    sleep 5
+
+    echo "--- Phase 6: Cool-down ---"
+    echo ""
+    echo "Reducing to 8000 connections..."
+    run_wrk 8 8000 20s
+    sleep 5
+
+    echo "Reducing to 3000 connections..."
+    run_wrk 4 3000 20s
+    sleep 5
+
+    echo "Reducing to 500 connections..."
+    run_wrk 2 500 20s
+fi
 
 echo ""
 echo "=========================================="

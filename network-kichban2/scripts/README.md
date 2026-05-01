@@ -82,6 +82,11 @@ Load simulation for high connection scenarios.
 ./simulate-load.sh
 ```
 
+**Fast test:**
+```bash
+./simulate-load.sh --fast
+```
+
 ## Workflow
 
 1. **Configure levels** in `../configs/thresholds.conf`
