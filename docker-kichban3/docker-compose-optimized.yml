@@ -1,0 +1,120 @@
+version: '3.8'
+
+services:
+  database:
+    image: thesis-postgres
+    container_name: optimized_database
+    environment:
+      POSTGRES_PASSWORD: testpassword
+      PGDATA: /var/lib/postgresql/data
+    volumes:
+      - db_data_opt:/var/lib/postgresql/data
+    networks:
+      - thesis-net
+    
+    # ════════════════════════════════════
+    # CGROUP OPTIMIZATION
+    # ════════════════════════════════════
+    blkio_config:
+      weight: 1000              # HIGHEST priority
+    cpu_shares: 2048
+    mem_limit: 3g
+    mem_reservation: 2g
+
+  # 5 BACKUP CONTAINERS - THROTTLED + LOW PRIORITY
+  backup1:
+    image: thesis-backup
+    container_name: optimized_backup1
+    tmpfs:
+      - /data:size=4G
+    networks:
+      - thesis-net
+    blkio_config:
+      weight: 50                # VERY LOW priority
+      device_write_bps:
+        - path: /dev/nvme0n1
+          rate: 80M             # Throttle to 80 MB/s
+    cpu_shares: 128
+    mem_limit: 256m
+
+  backup2:
+    image: thesis-backup
+    container_name: optimized_backup2
+    tmpfs:
+      - /data:size=4G
+    networks:
+      - thesis-net
+    blkio_config:
+      weight: 50
+      device_write_bps:
+        - path: /dev/nvme0n1
+          rate: 80M
+    cpu_shares: 128
+    mem_limit: 256m
+
+  backup3:
+    image: thesis-backup
+    container_name: optimized_backup3
+    tmpfs:
+      - /data:size=4G
+    networks:
+      - thesis-net
+    blkio_config:
+      weight: 50
+      device_write_bps:
+        - path: /dev/nvme0n1
+          rate: 80M
+    cpu_shares: 128
+    mem_limit: 256m
+
+  backup4:
+    image: thesis-backup
+    container_name: optimized_backup4
+    tmpfs:
+      - /data:size=4G
+    networks:
+      - thesis-net
+    blkio_config:
+      weight: 50
+      device_write_bps:
+        - path: /dev/nvme0n1
+          rate: 80M
+    cpu_shares: 128
+    mem_limit: 256m
+
+  backup5:
+    image: thesis-backup
+    container_name: optimized_backup5
+    tmpfs:
+      - /data:size=4G
+    networks:
+      - thesis-net
+    blkio_config:
+      weight: 50
+      device_write_bps:
+        - path: /dev/nvme0n1
+          rate: 80M
+    cpu_shares: 128
+    mem_limit: 256m
+
+  web:
+    image: thesis-web
+    container_name: optimized_web
+    ports:
+      - "8081:80"
+    tmpfs:
+      - /usr/share/nginx/html:size=500M
+    networks:
+      - thesis-net
+    blkio_config:
+      weight: 500
+    cpu_shares: 512
+    mem_limit: 1g
+
+volumes:
+  db_data_opt:
+    driver: local
+
+networks:
+  thesis-net:
+    driver: bridge

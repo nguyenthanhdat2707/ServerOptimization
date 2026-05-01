@@ -1,0 +1,1512 @@
+[2025-12-08 15:28:22] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-08 15:28:22] [INFO] Starting at Level 1
+[2025-12-08 15:28:22] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-08 15:28:34] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-08 15:28:34] [INFO] Starting at Level 1
+[2025-12-08 15:28:34] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-08 15:28:35] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-08 15:28:35] [MONITOR] conns=31 (estab=31, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:28:40] [MONITOR] conns=31 (estab=31, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:28:45] [MONITOR] conns=31 (estab=31, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:28:50] [MONITOR] conns=1029 (estab=1029, syn=0, tw=331) | Level: current=1, target=2
+[2025-12-08 15:28:50] [SCALE_UP] Connections increased: 1029 requires Level 2
+[2025-12-08 15:28:50] [TUNING] Applying Level 2 (connections=1029)
+[2025-12-08 15:28:51] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-08 15:28:56] [MONITOR] conns=1033 (estab=1033, syn=0, tw=1005) | Level: current=2, target=2
+[2025-12-08 15:29:01] [MONITOR] conns=1033 (estab=1033, syn=0, tw=1507) | Level: current=2, target=2
+[2025-12-08 15:29:06] [MONITOR] conns=1032 (estab=1032, syn=0, tw=2020) | Level: current=2, target=2
+[2025-12-08 15:29:11] [MONITOR] conns=1032 (estab=1032, syn=0, tw=2568) | Level: current=2, target=2
+[2025-12-08 15:29:16] [MONITOR] conns=32 (estab=32, syn=0, tw=3284) | Level: current=2, target=1
+[2025-12-08 15:29:16] [STABLE] Connections below threshold (32 < 700), stable_count=1/6
+[2025-12-08 15:29:22] [MONITOR] conns=2059 (estab=2059, syn=0, tw=3223) | Level: current=2, target=2
+[2025-12-08 15:29:22] [RESET] Connections stabilized at appropriate level
+[2025-12-08 15:29:27] [MONITOR] conns=2060 (estab=2060, syn=0, tw=3223) | Level: current=2, target=2
+[2025-12-08 15:29:32] [MONITOR] conns=2060 (estab=2060, syn=0, tw=4080) | Level: current=2, target=2
+[2025-12-08 15:29:37] [MONITOR] conns=2060 (estab=2060, syn=0, tw=4283) | Level: current=2, target=2
+[2025-12-08 15:29:42] [MONITOR] conns=2060 (estab=2060, syn=0, tw=5063) | Level: current=2, target=2
+[2025-12-08 15:29:47] [MONITOR] conns=2060 (estab=2060, syn=0, tw=5415) | Level: current=2, target=2
+[2025-12-08 15:29:53] [MONITOR] conns=38 (estab=38, syn=0, tw=5652) | Level: current=2, target=1
+[2025-12-08 15:29:53] [STABLE] Connections below threshold (38 < 700), stable_count=1/6
+[2025-12-08 15:29:58] [MONITOR] conns=2064 (estab=2064, syn=0, tw=4949) | Level: current=2, target=2
+[2025-12-08 15:29:58] [RESET] Connections stabilized at appropriate level
+[2025-12-08 15:30:03] [MONITOR] conns=2064 (estab=2064, syn=0, tw=4568) | Level: current=2, target=2
+[2025-12-08 15:30:08] [MONITOR] conns=2062 (estab=2062, syn=0, tw=4972) | Level: current=2, target=2
+[2025-12-08 15:30:13] [MONITOR] conns=2062 (estab=2062, syn=0, tw=4666) | Level: current=2, target=2
+[2025-12-08 15:30:18] [MONITOR] conns=2060 (estab=2060, syn=0, tw=4752) | Level: current=2, target=2
+[2025-12-08 15:30:24] [MONITOR] conns=2060 (estab=2060, syn=0, tw=5161) | Level: current=2, target=2
+[2025-12-08 15:30:29] [MONITOR] conns=35 (estab=35, syn=0, tw=5666) | Level: current=2, target=1
+[2025-12-08 15:30:29] [STABLE] Connections below threshold (35 < 700), stable_count=1/6
+[2025-12-08 15:30:34] [MONITOR] conns=2053 (estab=2053, syn=0, tw=4580) | Level: current=2, target=2
+[2025-12-08 15:30:34] [RESET] Connections stabilized at appropriate level
+[2025-12-08 15:30:39] [MONITOR] conns=2053 (estab=2053, syn=0, tw=4676) | Level: current=2, target=2
+[2025-12-08 15:30:44] [MONITOR] conns=2070 (estab=2070, syn=0, tw=4909) | Level: current=2, target=2
+[2025-12-08 15:30:49] [MONITOR] conns=2071 (estab=2071, syn=0, tw=4286) | Level: current=2, target=2
+[2025-12-08 15:30:55] [MONITOR] conns=2068 (estab=2068, syn=0, tw=4552) | Level: current=2, target=2
+[2025-12-08 15:31:00] [MONITOR] conns=2068 (estab=2068, syn=0, tw=4941) | Level: current=2, target=2
+[2025-12-08 15:31:05] [MONITOR] conns=50 (estab=50, syn=0, tw=5486) | Level: current=2, target=1
+[2025-12-08 15:31:05] [STABLE] Connections below threshold (50 < 700), stable_count=1/6
+[2025-12-08 15:31:10] [MONITOR] conns=2068 (estab=2068, syn=0, tw=4617) | Level: current=2, target=2
+[2025-12-08 15:31:10] [RESET] Connections stabilized at appropriate level
+[2025-12-08 15:31:15] [MONITOR] conns=2068 (estab=2068, syn=0, tw=4477) | Level: current=2, target=2
+[2025-12-08 15:31:20] [MONITOR] conns=2068 (estab=2068, syn=0, tw=4340) | Level: current=2, target=2
+[2025-12-08 15:31:25] [MONITOR] conns=2067 (estab=2067, syn=0, tw=4722) | Level: current=2, target=2
+[2025-12-08 15:31:31] [MONITOR] conns=2067 (estab=2067, syn=0, tw=4609) | Level: current=2, target=2
+[2025-12-08 15:31:36] [MONITOR] conns=2067 (estab=2067, syn=0, tw=5151) | Level: current=2, target=2
+[2025-12-08 15:31:41] [MONITOR] conns=102 (estab=102, syn=0, tw=5171) | Level: current=2, target=1
+[2025-12-08 15:31:41] [STABLE] Connections below threshold (102 < 700), stable_count=1/6
+[2025-12-08 15:31:46] [MONITOR] conns=2073 (estab=2073, syn=0, tw=4700) | Level: current=2, target=2
+[2025-12-08 15:31:46] [RESET] Connections stabilized at appropriate level
+[2025-12-08 15:31:51] [MONITOR] conns=2073 (estab=2073, syn=0, tw=4849) | Level: current=2, target=2
+[2025-12-08 15:31:57] [MONITOR] conns=2073 (estab=2073, syn=0, tw=4557) | Level: current=2, target=2
+[2025-12-08 15:32:02] [MONITOR] conns=48 (estab=48, syn=0, tw=5823) | Level: current=2, target=1
+[2025-12-08 15:32:02] [STABLE] Connections below threshold (48 < 700), stable_count=1/6
+[2025-12-08 15:32:07] [MONITOR] conns=2082 (estab=2082, syn=0, tw=5316) | Level: current=2, target=2
+[2025-12-08 15:32:07] [RESET] Connections stabilized at appropriate level
+[2025-12-08 15:32:12] [MONITOR] conns=2081 (estab=2081, syn=0, tw=5309) | Level: current=2, target=2
+[2025-12-08 15:32:17] [MONITOR] conns=2078 (estab=2078, syn=0, tw=5704) | Level: current=2, target=2
+[2025-12-08 15:32:22] [MONITOR] conns=2079 (estab=2079, syn=0, tw=5306) | Level: current=2, target=2
+[2025-12-08 15:32:27] [MONITOR] conns=45 (estab=45, syn=0, tw=5748) | Level: current=2, target=1
+[2025-12-08 15:32:28] [STABLE] Connections below threshold (45 < 700), stable_count=1/6
+[2025-12-08 15:32:33] [MONITOR] conns=1045 (estab=1045, syn=0, tw=4821) | Level: current=2, target=2
+[2025-12-08 15:32:33] [RESET] Connections stabilized at appropriate level
+[2025-12-08 15:32:38] [MONITOR] conns=1045 (estab=1045, syn=0, tw=4952) | Level: current=2, target=2
+[2025-12-08 15:32:43] [MONITOR] conns=1045 (estab=1045, syn=0, tw=4979) | Level: current=2, target=2
+[2025-12-08 15:32:48] [MONITOR] conns=1044 (estab=1044, syn=0, tw=5252) | Level: current=2, target=2
+[2025-12-08 15:32:53] [MONITOR] conns=45 (estab=45, syn=0, tw=4486) | Level: current=2, target=1
+[2025-12-08 15:32:53] [STABLE] Connections below threshold (45 < 700), stable_count=1/6
+[2025-12-08 15:32:58] [MONITOR] conns=44 (estab=44, syn=0, tw=4451) | Level: current=2, target=1
+[2025-12-08 15:32:58] [STABLE] Connections below threshold (44 < 700), stable_count=2/6
+[2025-12-08 15:33:03] [MONITOR] conns=43 (estab=43, syn=0, tw=3785) | Level: current=2, target=1
+[2025-12-08 15:33:03] [STABLE] Connections below threshold (43 < 700), stable_count=3/6
+[2025-12-08 15:33:08] [MONITOR] conns=45 (estab=45, syn=0, tw=3373) | Level: current=2, target=1
+[2025-12-08 15:33:08] [STABLE] Connections below threshold (45 < 700), stable_count=4/6
+[2025-12-08 15:33:14] [MONITOR] conns=45 (estab=45, syn=0, tw=3370) | Level: current=2, target=1
+[2025-12-08 15:33:14] [STABLE] Connections below threshold (45 < 700), stable_count=5/6
+[2025-12-08 15:33:19] [MONITOR] conns=45 (estab=45, syn=0, tw=2564) | Level: current=2, target=1
+[2025-12-08 15:33:19] [STABLE] Connections below threshold (45 < 700), stable_count=6/6
+[2025-12-08 15:33:19] [SCALE_DOWN] Scaling down to Level 1
+[2025-12-08 15:33:19] [TUNING] Applying Level 1 (stable for 6 cycles)
+[2025-12-08 15:33:19] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-08 15:33:24] [MONITOR] conns=45 (estab=45, syn=0, tw=2536) | Level: current=1, target=1
+[2025-12-08 15:33:29] [MONITOR] conns=44 (estab=44, syn=0, tw=1666) | Level: current=1, target=1
+[2025-12-08 15:33:34] [MONITOR] conns=36 (estab=36, syn=0, tw=1670) | Level: current=1, target=1
+[2025-12-08 15:33:39] [MONITOR] conns=36 (estab=36, syn=0, tw=1172) | Level: current=1, target=1
+[2025-12-08 15:33:44] [MONITOR] conns=36 (estab=36, syn=0, tw=1170) | Level: current=1, target=1
+[2025-12-08 15:33:50] [MONITOR] conns=36 (estab=36, syn=0, tw=252) | Level: current=1, target=1
+[2025-12-08 15:33:55] [MONITOR] conns=36 (estab=36, syn=0, tw=6) | Level: current=1, target=1
+[2025-12-08 15:34:00] [MONITOR] conns=36 (estab=36, syn=0, tw=6) | Level: current=1, target=1
+[2025-12-08 15:34:05] [MONITOR] conns=36 (estab=36, syn=0, tw=6) | Level: current=1, target=1
+[2025-12-08 15:34:10] [MONITOR] conns=36 (estab=36, syn=0, tw=6) | Level: current=1, target=1
+[2025-12-08 15:34:15] [MONITOR] conns=34 (estab=34, syn=0, tw=7) | Level: current=1, target=1
+[2025-12-08 15:34:20] [MONITOR] conns=39 (estab=39, syn=0, tw=7) | Level: current=1, target=1
+[2025-12-08 15:34:25] [MONITOR] conns=39 (estab=39, syn=0, tw=7) | Level: current=1, target=1
+[2025-12-08 15:34:30] [MONITOR] conns=39 (estab=39, syn=0, tw=7) | Level: current=1, target=1
+[2025-12-08 15:34:35] [MONITOR] conns=39 (estab=39, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:34:40] [MONITOR] conns=39 (estab=39, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:34:46] [MONITOR] conns=39 (estab=39, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:34:51] [MONITOR] conns=39 (estab=39, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:34:56] [MONITOR] conns=39 (estab=39, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:35:01] [MONITOR] conns=40 (estab=40, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:35:06] [MONITOR] conns=40 (estab=40, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:35:11] [MONITOR] conns=39 (estab=39, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:35:16] [MONITOR] conns=38 (estab=38, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:35:21] [MONITOR] conns=37 (estab=37, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:35:26] [MONITOR] conns=39 (estab=39, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:35:31] [MONITOR] conns=39 (estab=39, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:35:37] [MONITOR] conns=39 (estab=39, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:35:42] [MONITOR] conns=39 (estab=39, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:35:47] [MONITOR] conns=43 (estab=43, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:35:52] [MONITOR] conns=43 (estab=43, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:35:57] [MONITOR] conns=43 (estab=43, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:36:02] [MONITOR] conns=44 (estab=44, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:36:07] [MONITOR] conns=43 (estab=43, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:36:12] [MONITOR] conns=43 (estab=43, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:36:17] [MONITOR] conns=45 (estab=45, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 15:36:22] [MONITOR] conns=45 (estab=45, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 15:36:27] [MONITOR] conns=45 (estab=45, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 15:36:33] [MONITOR] conns=44 (estab=44, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:36:38] [MONITOR] conns=44 (estab=44, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:36:43] [MONITOR] conns=43 (estab=43, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:36:48] [MONITOR] conns=44 (estab=44, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:36:53] [MONITOR] conns=44 (estab=44, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:36:58] [MONITOR] conns=44 (estab=44, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:37:03] [MONITOR] conns=44 (estab=44, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:37:08] [MONITOR] conns=44 (estab=44, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:37:13] [MONITOR] conns=44 (estab=44, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:37:18] [MONITOR] conns=42 (estab=42, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:37:24] [MONITOR] conns=41 (estab=41, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:37:29] [MONITOR] conns=44 (estab=44, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:37:34] [MONITOR] conns=44 (estab=44, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:37:39] [MONITOR] conns=44 (estab=44, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:37:44] [MONITOR] conns=44 (estab=44, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:37:49] [MONITOR] conns=45 (estab=45, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:37:54] [MONITOR] conns=45 (estab=45, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:37:59] [MONITOR] conns=45 (estab=45, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:38:04] [MONITOR] conns=45 (estab=45, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:38:09] [MONITOR] conns=44 (estab=44, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:38:15] [MONITOR] conns=42 (estab=42, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:38:20] [MONITOR] conns=42 (estab=42, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:38:25] [MONITOR] conns=42 (estab=42, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-08 15:38:30] [MONITOR] conns=42 (estab=42, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-08 15:38:35] [MONITOR] conns=42 (estab=42, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-08 15:38:40] [MONITOR] conns=42 (estab=42, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-08 15:38:45] [MONITOR] conns=42 (estab=42, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-08 15:38:50] [MONITOR] conns=42 (estab=42, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:38:55] [MONITOR] conns=42 (estab=42, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:39:00] [MONITOR] conns=42 (estab=42, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:39:06] [MONITOR] conns=42 (estab=42, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:39:11] [MONITOR] conns=41 (estab=41, syn=0, tw=5) | Level: current=1, target=1
+[2025-12-08 15:39:16] [MONITOR] conns=41 (estab=41, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-08 15:39:21] [MONITOR] conns=41 (estab=41, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-08 15:39:26] [MONITOR] conns=41 (estab=41, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:39:31] [MONITOR] conns=41 (estab=41, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:39:36] [MONITOR] conns=40 (estab=40, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:39:41] [MONITOR] conns=40 (estab=40, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:39:46] [MONITOR] conns=40 (estab=40, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:39:51] [MONITOR] conns=40 (estab=40, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:39:56] [MONITOR] conns=40 (estab=40, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:40:02] [MONITOR] conns=40 (estab=40, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 15:40:07] [MONITOR] conns=39 (estab=39, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:40:12] [MONITOR] conns=38 (estab=38, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 15:40:17] [MONITOR] conns=36 (estab=36, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:40:22] [MONITOR] conns=36 (estab=36, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-08 15:40:27] [INFO] Auto-tuner stopped
+[2025-12-08 16:16:50] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-08 16:16:50] [INFO] Starting at Level 1
+[2025-12-08 16:16:50] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-08 16:16:50] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-08 16:16:51] [MONITOR] conns=38 (estab=38, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 16:16:56] [MONITOR] conns=38 (estab=38, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-08 16:17:01] [MONITOR] conns=1038 (estab=1038, syn=0, tw=220) | Level: current=1, target=2
+[2025-12-08 16:17:01] [SCALE_UP] Connections increased: 1038 requires Level 2
+[2025-12-08 16:17:01] [TUNING] Applying Level 2 (connections=1038)
+[2025-12-08 16:17:01] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-08 16:17:06] [MONITOR] conns=1037 (estab=1037, syn=0, tw=811) | Level: current=2, target=2
+[2025-12-08 16:17:12] [MONITOR] conns=1038 (estab=1038, syn=0, tw=1415) | Level: current=2, target=2
+[2025-12-08 16:17:17] [MONITOR] conns=1036 (estab=1036, syn=0, tw=1996) | Level: current=2, target=2
+[2025-12-08 16:17:22] [MONITOR] conns=1036 (estab=1036, syn=0, tw=2540) | Level: current=2, target=2
+[2025-12-08 16:17:27] [MONITOR] conns=35 (estab=35, syn=0, tw=3148) | Level: current=2, target=1
+[2025-12-08 16:17:27] [STABLE] Connections below threshold (35 < 700), stable_count=1/6
+[2025-12-08 16:17:32] [MONITOR] conns=2060 (estab=2060, syn=0, tw=3031) | Level: current=2, target=2
+[2025-12-08 16:17:32] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:17:37] [MONITOR] conns=2063 (estab=2063, syn=0, tw=3031) | Level: current=2, target=2
+[2025-12-08 16:17:43] [MONITOR] conns=2063 (estab=2063, syn=0, tw=3988) | Level: current=2, target=2
+[2025-12-08 16:17:48] [MONITOR] conns=2061 (estab=2061, syn=0, tw=4043) | Level: current=2, target=2
+[2025-12-08 16:17:53] [MONITOR] conns=2063 (estab=2063, syn=0, tw=4716) | Level: current=2, target=2
+[2025-12-08 16:17:58] [MONITOR] conns=2063 (estab=2063, syn=0, tw=5005) | Level: current=2, target=2
+[2025-12-08 16:18:03] [MONITOR] conns=37 (estab=37, syn=0, tw=5750) | Level: current=2, target=1
+[2025-12-08 16:18:03] [STABLE] Connections below threshold (37 < 700), stable_count=1/6
+[2025-12-08 16:18:08] [MONITOR] conns=2063 (estab=2063, syn=0, tw=4775) | Level: current=2, target=2
+[2025-12-08 16:18:08] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:18:14] [MONITOR] conns=2063 (estab=2063, syn=0, tw=4498) | Level: current=2, target=2
+[2025-12-08 16:18:19] [MONITOR] conns=2063 (estab=2063, syn=0, tw=4889) | Level: current=2, target=2
+[2025-12-08 16:18:24] [MONITOR] conns=2062 (estab=2062, syn=0, tw=4661) | Level: current=2, target=2
+[2025-12-08 16:18:29] [MONITOR] conns=2062 (estab=2062, syn=0, tw=4616) | Level: current=2, target=2
+[2025-12-08 16:18:34] [MONITOR] conns=2063 (estab=2063, syn=0, tw=4930) | Level: current=2, target=2
+[2025-12-08 16:18:39] [MONITOR] conns=36 (estab=36, syn=0, tw=5202) | Level: current=2, target=1
+[2025-12-08 16:18:39] [STABLE] Connections below threshold (36 < 700), stable_count=1/6
+[2025-12-08 16:18:45] [MONITOR] conns=2054 (estab=2054, syn=0, tw=4862) | Level: current=2, target=2
+[2025-12-08 16:18:45] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:18:50] [MONITOR] conns=2054 (estab=2054, syn=0, tw=4450) | Level: current=2, target=2
+[2025-12-08 16:18:55] [MONITOR] conns=2054 (estab=2054, syn=0, tw=4560) | Level: current=2, target=2
+[2025-12-08 16:19:00] [MONITOR] conns=2052 (estab=2052, syn=0, tw=4881) | Level: current=2, target=2
+[2025-12-08 16:19:05] [MONITOR] conns=2054 (estab=2054, syn=0, tw=4408) | Level: current=2, target=2
+[2025-12-08 16:19:11] [MONITOR] conns=2054 (estab=2054, syn=0, tw=5053) | Level: current=2, target=2
+[2025-12-08 16:19:16] [MONITOR] conns=31 (estab=31, syn=0, tw=5332) | Level: current=2, target=1
+[2025-12-08 16:19:16] [STABLE] Connections below threshold (31 < 700), stable_count=1/6
+[2025-12-08 16:19:21] [MONITOR] conns=2049 (estab=2049, syn=0, tw=4487) | Level: current=2, target=2
+[2025-12-08 16:19:21] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:19:26] [MONITOR] conns=2049 (estab=2049, syn=0, tw=4251) | Level: current=2, target=2
+[2025-12-08 16:19:31] [MONITOR] conns=2049 (estab=2049, syn=0, tw=4564) | Level: current=2, target=2
+[2025-12-08 16:19:36] [MONITOR] conns=2049 (estab=2049, syn=0, tw=4689) | Level: current=2, target=2
+[2025-12-08 16:19:42] [MONITOR] conns=2049 (estab=2049, syn=0, tw=4434) | Level: current=2, target=2
+[2025-12-08 16:19:47] [MONITOR] conns=2053 (estab=2053, syn=0, tw=5195) | Level: current=2, target=2
+[2025-12-08 16:19:52] [MONITOR] conns=35 (estab=35, syn=0, tw=5301) | Level: current=2, target=1
+[2025-12-08 16:19:52] [STABLE] Connections below threshold (35 < 700), stable_count=1/6
+[2025-12-08 16:19:57] [MONITOR] conns=2061 (estab=2061, syn=0, tw=4502) | Level: current=2, target=2
+[2025-12-08 16:19:57] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:20:02] [MONITOR] conns=2058 (estab=2058, syn=0, tw=4839) | Level: current=2, target=2
+[2025-12-08 16:20:07] [MONITOR] conns=2062 (estab=2062, syn=0, tw=4178) | Level: current=2, target=2
+[2025-12-08 16:20:12] [MONITOR] conns=2061 (estab=2061, syn=0, tw=4715) | Level: current=2, target=2
+[2025-12-08 16:20:18] [MONITOR] conns=2070 (estab=2070, syn=0, tw=4456) | Level: current=2, target=2
+[2025-12-08 16:20:23] [MONITOR] conns=2072 (estab=2072, syn=0, tw=4452) | Level: current=2, target=2
+[2025-12-08 16:20:28] [MONITOR] conns=2069 (estab=2069, syn=0, tw=4878) | Level: current=2, target=2
+[2025-12-08 16:20:33] [MONITOR] conns=2069 (estab=2069, syn=0, tw=4610) | Level: current=2, target=2
+[2025-12-08 16:20:38] [MONITOR] conns=35 (estab=35, syn=0, tw=5197) | Level: current=2, target=1
+[2025-12-08 16:20:38] [STABLE] Connections below threshold (35 < 700), stable_count=1/6
+[2025-12-08 16:20:43] [MONITOR] conns=1035 (estab=1035, syn=0, tw=4823) | Level: current=2, target=2
+[2025-12-08 16:20:43] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:20:48] [MONITOR] conns=1033 (estab=1033, syn=0, tw=4411) | Level: current=2, target=2
+[2025-12-08 16:20:54] [MONITOR] conns=1036 (estab=1036, syn=0, tw=4445) | Level: current=2, target=2
+[2025-12-08 16:20:59] [MONITOR] conns=1036 (estab=1036, syn=0, tw=4827) | Level: current=2, target=2
+[2025-12-08 16:21:04] [MONITOR] conns=36 (estab=36, syn=0, tw=5526) | Level: current=2, target=1
+[2025-12-08 16:21:04] [STABLE] Connections below threshold (36 < 700), stable_count=1/6
+[2025-12-08 16:21:09] [MONITOR] conns=36 (estab=36, syn=0, tw=4538) | Level: current=2, target=1
+[2025-12-08 16:21:09] [STABLE] Connections below threshold (36 < 700), stable_count=2/6
+[2025-12-08 16:21:14] [MONITOR] conns=36 (estab=36, syn=0, tw=3811) | Level: current=2, target=1
+[2025-12-08 16:21:14] [STABLE] Connections below threshold (36 < 700), stable_count=3/6
+[2025-12-08 16:21:19] [MONITOR] conns=34 (estab=34, syn=0, tw=3668) | Level: current=2, target=1
+[2025-12-08 16:21:19] [STABLE] Connections below threshold (34 < 700), stable_count=4/6
+[2025-12-08 16:21:24] [MONITOR] conns=34 (estab=34, syn=0, tw=3666) | Level: current=2, target=1
+[2025-12-08 16:21:24] [STABLE] Connections below threshold (34 < 700), stable_count=5/6
+[2025-12-08 16:21:29] [MONITOR] conns=34 (estab=34, syn=0, tw=2851) | Level: current=2, target=1
+[2025-12-08 16:21:29] [STABLE] Connections below threshold (34 < 700), stable_count=6/6
+[2025-12-08 16:21:29] [SCALE_DOWN] Scaling down to Level 1
+[2025-12-08 16:21:29] [TUNING] Applying Level 1 (stable for 6 cycles)
+[2025-12-08 16:21:30] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-08 16:21:35] [MONITOR] conns=34 (estab=34, syn=0, tw=2850) | Level: current=1, target=1
+[2025-12-08 16:21:40] [MONITOR] conns=34 (estab=34, syn=0, tw=2048) | Level: current=1, target=1
+[2025-12-08 16:21:45] [MONITOR] conns=34 (estab=34, syn=0, tw=1740) | Level: current=1, target=1
+[2025-12-08 16:21:50] [MONITOR] conns=36 (estab=36, syn=0, tw=1241) | Level: current=1, target=1
+[2025-12-08 16:21:55] [MONITOR] conns=36 (estab=36, syn=0, tw=1240) | Level: current=1, target=1
+[2025-12-08 16:22:00] [MONITOR] conns=35 (estab=35, syn=0, tw=740) | Level: current=1, target=1
+[2025-12-08 16:22:05] [MONITOR] conns=36 (estab=36, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 16:22:11] [MONITOR] conns=36 (estab=36, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 16:22:16] [MONITOR] conns=36 (estab=36, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 16:22:21] [MONITOR] conns=36 (estab=36, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 16:22:26] [MONITOR] conns=36 (estab=36, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 16:22:31] [MONITOR] conns=36 (estab=36, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 16:22:36] [MONITOR] conns=36 (estab=36, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 16:22:41] [MONITOR] conns=36 (estab=36, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 16:22:46] [MONITOR] conns=36 (estab=36, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 16:22:51] [MONITOR] conns=36 (estab=36, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 16:22:56] [MONITOR] conns=36 (estab=36, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 16:23:02] [MONITOR] conns=36 (estab=36, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 16:23:07] [MONITOR] conns=1036 (estab=1036, syn=0, tw=148) | Level: current=1, target=2
+[2025-12-08 16:23:07] [SCALE_UP] Connections increased: 1036 requires Level 2
+[2025-12-08 16:23:07] [TUNING] Applying Level 2 (connections=1036)
+[2025-12-08 16:23:07] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-08 16:23:12] [MONITOR] conns=1036 (estab=1036, syn=0, tw=723) | Level: current=2, target=2
+[2025-12-08 16:23:18] [MONITOR] conns=1032 (estab=1032, syn=0, tw=1287) | Level: current=2, target=2
+[2025-12-08 16:23:23] [MONITOR] conns=1032 (estab=1032, syn=0, tw=1736) | Level: current=2, target=2
+[2025-12-08 16:23:28] [MONITOR] conns=1032 (estab=1032, syn=0, tw=2304) | Level: current=2, target=2
+[2025-12-08 16:23:33] [MONITOR] conns=32 (estab=32, syn=0, tw=2933) | Level: current=2, target=1
+[2025-12-08 16:23:33] [STABLE] Connections below threshold (32 < 700), stable_count=1/6
+[2025-12-08 16:23:38] [MONITOR] conns=2058 (estab=2058, syn=0, tw=2935) | Level: current=2, target=2
+[2025-12-08 16:23:38] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:23:43] [MONITOR] conns=2058 (estab=2058, syn=0, tw=2935) | Level: current=2, target=2
+[2025-12-08 16:23:48] [MONITOR] conns=2058 (estab=2058, syn=0, tw=3929) | Level: current=2, target=2
+[2025-12-08 16:23:54] [MONITOR] conns=2058 (estab=2058, syn=0, tw=3978) | Level: current=2, target=2
+[2025-12-08 16:23:59] [MONITOR] conns=2058 (estab=2058, syn=0, tw=4764) | Level: current=2, target=2
+[2025-12-08 16:24:04] [MONITOR] conns=2054 (estab=2054, syn=0, tw=4979) | Level: current=2, target=2
+[2025-12-08 16:24:09] [MONITOR] conns=31 (estab=31, syn=0, tw=5891) | Level: current=2, target=1
+[2025-12-08 16:24:09] [STABLE] Connections below threshold (31 < 700), stable_count=1/6
+[2025-12-08 16:24:14] [MONITOR] conns=2057 (estab=2057, syn=0, tw=5155) | Level: current=2, target=2
+[2025-12-08 16:24:14] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:24:20] [MONITOR] conns=2055 (estab=2055, syn=0, tw=4845) | Level: current=2, target=2
+[2025-12-08 16:24:25] [MONITOR] conns=2055 (estab=2055, syn=0, tw=5070) | Level: current=2, target=2
+[2025-12-08 16:24:30] [MONITOR] conns=2053 (estab=2053, syn=0, tw=4825) | Level: current=2, target=2
+[2025-12-08 16:24:35] [MONITOR] conns=2055 (estab=2055, syn=0, tw=4862) | Level: current=2, target=2
+[2025-12-08 16:24:40] [MONITOR] conns=2054 (estab=2054, syn=0, tw=5309) | Level: current=2, target=2
+[2025-12-08 16:24:45] [MONITOR] conns=33 (estab=33, syn=0, tw=6043) | Level: current=2, target=1
+[2025-12-08 16:24:45] [STABLE] Connections below threshold (33 < 700), stable_count=1/6
+[2025-12-08 16:24:51] [MONITOR] conns=2051 (estab=2051, syn=0, tw=5188) | Level: current=2, target=2
+[2025-12-08 16:24:51] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:24:56] [MONITOR] conns=2051 (estab=2051, syn=0, tw=5314) | Level: current=2, target=2
+[2025-12-08 16:25:01] [MONITOR] conns=2051 (estab=2051, syn=0, tw=5564) | Level: current=2, target=2
+[2025-12-08 16:25:06] [MONITOR] conns=2051 (estab=2051, syn=0, tw=5286) | Level: current=2, target=2
+[2025-12-08 16:25:11] [MONITOR] conns=2051 (estab=2051, syn=0, tw=4936) | Level: current=2, target=2
+[2025-12-08 16:25:17] [MONITOR] conns=2052 (estab=2052, syn=0, tw=5415) | Level: current=2, target=2
+[2025-12-08 16:25:22] [MONITOR] conns=34 (estab=34, syn=0, tw=5786) | Level: current=2, target=1
+[2025-12-08 16:25:22] [STABLE] Connections below threshold (34 < 700), stable_count=1/6
+[2025-12-08 16:25:27] [MONITOR] conns=2052 (estab=2052, syn=0, tw=4708) | Level: current=2, target=2
+[2025-12-08 16:25:27] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:25:32] [MONITOR] conns=2050 (estab=2050, syn=0, tw=4698) | Level: current=2, target=2
+[2025-12-08 16:25:37] [MONITOR] conns=2052 (estab=2052, syn=0, tw=4583) | Level: current=2, target=2
+[2025-12-08 16:25:42] [MONITOR] conns=2051 (estab=2051, syn=0, tw=4734) | Level: current=2, target=2
+[2025-12-08 16:25:48] [MONITOR] conns=2052 (estab=2052, syn=0, tw=4137) | Level: current=2, target=2
+[2025-12-08 16:25:53] [MONITOR] conns=2051 (estab=2051, syn=0, tw=4711) | Level: current=2, target=2
+[2025-12-08 16:25:58] [MONITOR] conns=34 (estab=34, syn=0, tw=5066) | Level: current=2, target=1
+[2025-12-08 16:25:58] [STABLE] Connections below threshold (34 < 700), stable_count=1/6
+[2025-12-08 16:26:03] [MONITOR] conns=2059 (estab=2059, syn=0, tw=3857) | Level: current=2, target=2
+[2025-12-08 16:26:03] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:26:08] [MONITOR] conns=2061 (estab=2061, syn=0, tw=4319) | Level: current=2, target=2
+[2025-12-08 16:26:13] [MONITOR] conns=2061 (estab=2061, syn=0, tw=4356) | Level: current=2, target=2
+[2025-12-08 16:26:19] [MONITOR] conns=31 (estab=31, syn=0, tw=5172) | Level: current=2, target=1
+[2025-12-08 16:26:19] [STABLE] Connections below threshold (31 < 700), stable_count=1/6
+[2025-12-08 16:26:24] [MONITOR] conns=2066 (estab=2066, syn=0, tw=4617) | Level: current=2, target=2
+[2025-12-08 16:26:24] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:26:29] [MONITOR] conns=2071 (estab=2071, syn=0, tw=4617) | Level: current=2, target=2
+[2025-12-08 16:26:34] [MONITOR] conns=2064 (estab=2064, syn=0, tw=5199) | Level: current=2, target=2
+[2025-12-08 16:26:39] [MONITOR] conns=2067 (estab=2067, syn=0, tw=4771) | Level: current=2, target=2
+[2025-12-08 16:26:44] [MONITOR] conns=32 (estab=32, syn=0, tw=5332) | Level: current=2, target=1
+[2025-12-08 16:26:44] [STABLE] Connections below threshold (32 < 700), stable_count=1/6
+[2025-12-08 16:26:50] [MONITOR] conns=1036 (estab=1036, syn=0, tw=5069) | Level: current=2, target=2
+[2025-12-08 16:26:50] [RESET] Connections stabilized at appropriate level
+[2025-12-08 16:26:55] [MONITOR] conns=1036 (estab=1036, syn=0, tw=5097) | Level: current=2, target=2
+[2025-12-08 16:27:00] [MONITOR] conns=1036 (estab=1036, syn=0, tw=5059) | Level: current=2, target=2
+[2025-12-08 16:27:05] [MONITOR] conns=1036 (estab=1036, syn=0, tw=5439) | Level: current=2, target=2
+[2025-12-08 16:27:10] [MONITOR] conns=35 (estab=35, syn=0, tw=4984) | Level: current=2, target=1
+[2025-12-08 16:27:10] [STABLE] Connections below threshold (35 < 700), stable_count=1/6
+[2025-12-08 16:27:15] [MONITOR] conns=35 (estab=35, syn=0, tw=4815) | Level: current=2, target=1
+[2025-12-08 16:27:15] [STABLE] Connections below threshold (35 < 700), stable_count=2/6
+[2025-12-08 16:27:20] [MONITOR] conns=35 (estab=35, syn=0, tw=4511) | Level: current=2, target=1
+[2025-12-08 16:27:20] [STABLE] Connections below threshold (35 < 700), stable_count=3/6
+[2025-12-08 16:27:25] [MONITOR] conns=35 (estab=35, syn=0, tw=3900) | Level: current=2, target=1
+[2025-12-08 16:27:25] [STABLE] Connections below threshold (35 < 700), stable_count=4/6
+[2025-12-08 16:27:30] [MONITOR] conns=36 (estab=36, syn=0, tw=3900) | Level: current=2, target=1
+[2025-12-08 16:27:30] [STABLE] Connections below threshold (36 < 700), stable_count=5/6
+[2025-12-08 16:27:36] [MONITOR] conns=36 (estab=36, syn=0, tw=3385) | Level: current=2, target=1
+[2025-12-08 16:27:36] [STABLE] Connections below threshold (36 < 700), stable_count=6/6
+[2025-12-08 16:27:36] [SCALE_DOWN] Scaling down to Level 1
+[2025-12-08 16:27:36] [TUNING] Applying Level 1 (stable for 6 cycles)
+[2025-12-08 16:27:36] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-08 16:27:41] [MONITOR] conns=36 (estab=36, syn=0, tw=2879) | Level: current=1, target=1
+[2025-12-08 16:27:46] [MONITOR] conns=36 (estab=36, syn=0, tw=1744) | Level: current=1, target=1
+[2025-12-08 16:27:51] [MONITOR] conns=36 (estab=36, syn=0, tw=1742) | Level: current=1, target=1
+[2025-12-08 16:27:56] [MONITOR] conns=36 (estab=36, syn=0, tw=1742) | Level: current=1, target=1
+[2025-12-08 16:28:01] [MONITOR] conns=36 (estab=36, syn=0, tw=1242) | Level: current=1, target=1
+[2025-12-08 16:28:06] [MONITOR] conns=36 (estab=36, syn=0, tw=242) | Level: current=1, target=1
+[2025-12-08 16:28:12] [MONITOR] conns=36 (estab=36, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-08 16:28:17] [MONITOR] conns=34 (estab=34, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-08 16:28:22] [MONITOR] conns=2060 (estab=2060, syn=0, tw=3) | Level: current=1, target=2
+[2025-12-08 16:28:22] [SCALE_UP] Connections increased: 2060 requires Level 2
+[2025-12-08 16:28:22] [TUNING] Applying Level 2 (connections=2060)
+[2025-12-08 16:28:22] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-08 16:28:27] [MONITOR] conns=2060 (estab=2060, syn=0, tw=3) | Level: current=2, target=2
+[2025-12-08 16:28:33] [MONITOR] conns=2060 (estab=2060, syn=0, tw=968) | Level: current=2, target=2
+[2025-12-08 16:28:38] [MONITOR] conns=2060 (estab=2060, syn=0, tw=1122) | Level: current=2, target=2
+[2025-12-08 16:28:43] [MONITOR] conns=2060 (estab=2060, syn=0, tw=2020) | Level: current=2, target=2
+[2025-12-08 16:28:48] [MONITOR] conns=2060 (estab=2060, syn=0, tw=2472) | Level: current=2, target=2
+[2025-12-08 16:28:53] [MONITOR] conns=34 (estab=34, syn=0, tw=3522) | Level: current=2, target=1
+[2025-12-08 16:28:53] [STABLE] Connections below threshold (34 < 700), stable_count=1/6
+[2025-12-08 16:28:58] [MONITOR] conns=36 (estab=36, syn=0, tw=3522) | Level: current=2, target=1
+[2025-12-08 16:28:58] [STABLE] Connections below threshold (36 < 700), stable_count=2/6
+[2025-12-08 16:29:03] [MONITOR] conns=35 (estab=35, syn=0, tw=3522) | Level: current=2, target=1
+[2025-12-08 16:29:03] [STABLE] Connections below threshold (35 < 700), stable_count=3/6
+[2025-12-08 16:29:09] [MONITOR] conns=35 (estab=35, syn=0, tw=3522) | Level: current=2, target=1
+[2025-12-08 16:29:09] [STABLE] Connections below threshold (35 < 700), stable_count=4/6
+[2025-12-08 16:29:14] [MONITOR] conns=35 (estab=35, syn=0, tw=3522) | Level: current=2, target=1
+[2025-12-08 16:29:14] [STABLE] Connections below threshold (35 < 700), stable_count=5/6
+[2025-12-08 16:29:19] [MONITOR] conns=30 (estab=30, syn=0, tw=3524) | Level: current=2, target=1
+[2025-12-08 16:29:19] [STABLE] Connections below threshold (30 < 700), stable_count=6/6
+[2025-12-08 16:29:19] [SCALE_DOWN] Scaling down to Level 1
+[2025-12-08 16:29:19] [TUNING] Applying Level 1 (stable for 6 cycles)
+[2025-12-08 16:29:19] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-08 16:29:24] [MONITOR] conns=30 (estab=30, syn=0, tw=3522) | Level: current=1, target=1
+[2025-12-08 16:29:29] [MONITOR] conns=30 (estab=30, syn=0, tw=3522) | Level: current=1, target=1
+[2025-12-08 16:29:34] [MONITOR] conns=31 (estab=31, syn=0, tw=2735) | Level: current=1, target=1
+[2025-12-08 16:29:40] [MONITOR] conns=31 (estab=31, syn=0, tw=2512) | Level: current=1, target=1
+[2025-12-08 16:29:45] [MONITOR] conns=30 (estab=30, syn=0, tw=1502) | Level: current=1, target=1
+[2025-12-08 16:29:50] [MONITOR] conns=36 (estab=36, syn=0, tw=1042) | Level: current=1, target=1
+[2025-12-08 16:29:55] [MONITOR] conns=38 (estab=38, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-08 16:30:00] [MONITOR] conns=38 (estab=38, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-08 16:30:05] [MONITOR] conns=38 (estab=38, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-08 16:30:10] [MONITOR] conns=38 (estab=38, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-08 16:30:15] [MONITOR] conns=2064 (estab=2064, syn=0, tw=6) | Level: current=1, target=2
+[2025-12-08 16:30:15] [SCALE_UP] Connections increased: 2064 requires Level 2
+[2025-12-08 16:30:15] [TUNING] Applying Level 2 (connections=2064)
+[2025-12-08 16:30:16] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-08 16:30:18] [INFO] Auto-tuner stopped
+[2025-12-08 17:43:54] === High Connection Auto-Tuner Started ===
+[2025-12-08 17:43:54] [INFO] MAX_LEVEL detected = 5
+[2025-12-08 17:43:54] [INFO] Starting at Level 1
+[2025-12-08 17:43:54] [TUNING] Applying Level 1 profile
+[2025-12-08 17:43:57] [SUCCESS] Level 1 applied - somaxconn=4096, syn_backlog=2048, fin_timeout=60, tw_reuse=0
+[2025-12-09 11:41:08] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-09 11:41:08] [INFO] Starting at Level 1
+[2025-12-09 11:41:08] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-09 11:41:08] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-09 11:41:08] [MONITOR] conns=18 (estab=18, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 11:41:13] [MONITOR] conns=18 (estab=18, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 11:41:18] [MONITOR] conns=18 (estab=18, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 11:41:23] [MONITOR] conns=1018 (estab=1018, syn=0, tw=17) | Level: current=1, target=2
+[2025-12-09 11:41:23] [SCALE_UP] Connections increased: 1018 requires Level 2
+[2025-12-09 11:41:23] [TUNING] Applying Level 2 (connections=1018)
+[2025-12-09 11:41:24] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-09 11:41:29] [MONITOR] conns=1020 (estab=1020, syn=0, tw=573) | Level: current=2, target=2
+[2025-12-09 11:41:34] [MONITOR] conns=1020 (estab=1020, syn=0, tw=1214) | Level: current=2, target=2
+[2025-12-09 11:41:39] [MONITOR] conns=1018 (estab=1018, syn=0, tw=1881) | Level: current=2, target=2
+[2025-12-09 11:41:44] [MONITOR] conns=1018 (estab=1018, syn=0, tw=2434) | Level: current=2, target=2
+[2025-12-09 11:41:50] [MONITOR] conns=1018 (estab=1018, syn=0, tw=2953) | Level: current=2, target=2
+[2025-12-09 11:41:55] [MONITOR] conns=18 (estab=18, syn=0, tw=3338) | Level: current=2, target=1
+[2025-12-09 11:41:55] [STABLE] Connections below threshold (18 < 700), stable_count=1/6
+[2025-12-09 11:42:00] [MONITOR] conns=2044 (estab=2044, syn=0, tw=3209) | Level: current=2, target=2
+[2025-12-09 11:42:00] [RESET] Connections stabilized at appropriate level
+[2025-12-09 11:42:05] [MONITOR] conns=2044 (estab=2044, syn=0, tw=3428) | Level: current=2, target=2
+[2025-12-09 11:42:10] [MONITOR] conns=2041 (estab=2041, syn=0, tw=4192) | Level: current=2, target=2
+[2025-12-09 11:42:15] [MONITOR] conns=2044 (estab=2044, syn=0, tw=4631) | Level: current=2, target=2
+[2025-12-09 11:42:21] [MONITOR] conns=2044 (estab=2044, syn=0, tw=5151) | Level: current=2, target=2
+[2025-12-09 11:42:26] [MONITOR] conns=2043 (estab=2043, syn=0, tw=5784) | Level: current=2, target=2
+[2025-12-09 11:42:31] [MONITOR] conns=21 (estab=21, syn=0, tw=5682) | Level: current=2, target=1
+[2025-12-09 11:42:31] [STABLE] Connections below threshold (21 < 700), stable_count=1/6
+[2025-12-09 11:42:36] [MONITOR] conns=2042 (estab=2042, syn=0, tw=4864) | Level: current=2, target=2
+[2025-12-09 11:42:36] [RESET] Connections stabilized at appropriate level
+[2025-12-09 11:42:41] [MONITOR] conns=2039 (estab=2039, syn=0, tw=4678) | Level: current=2, target=2
+[2025-12-09 11:42:46] [MONITOR] conns=2042 (estab=2042, syn=0, tw=4767) | Level: current=2, target=2
+[2025-12-09 11:42:52] [MONITOR] conns=2042 (estab=2042, syn=0, tw=5148) | Level: current=2, target=2
+[2025-12-09 11:42:57] [MONITOR] conns=2041 (estab=2041, syn=0, tw=5081) | Level: current=2, target=2
+[2025-12-09 11:43:02] [MONITOR] conns=16 (estab=16, syn=0, tw=5733) | Level: current=2, target=1
+[2025-12-09 11:43:02] [STABLE] Connections below threshold (16 < 700), stable_count=1/6
+[2025-12-09 11:43:07] [MONITOR] conns=2036 (estab=2036, syn=0, tw=5295) | Level: current=2, target=2
+[2025-12-09 11:43:07] [RESET] Connections stabilized at appropriate level
+[2025-12-09 11:43:12] [MONITOR] conns=2034 (estab=2034, syn=0, tw=4940) | Level: current=2, target=2
+[2025-12-09 11:43:17] [MONITOR] conns=2034 (estab=2034, syn=0, tw=4678) | Level: current=2, target=2
+[2025-12-09 11:43:23] [MONITOR] conns=2034 (estab=2034, syn=0, tw=4634) | Level: current=2, target=2
+[2025-12-09 11:43:28] [MONITOR] conns=2034 (estab=2034, syn=0, tw=4636) | Level: current=2, target=2
+[2025-12-09 11:43:33] [MONITOR] conns=2033 (estab=2033, syn=0, tw=4839) | Level: current=2, target=2
+[2025-12-09 11:43:38] [MONITOR] conns=15 (estab=15, syn=0, tw=5181) | Level: current=2, target=1
+[2025-12-09 11:43:38] [STABLE] Connections below threshold (15 < 700), stable_count=1/6
+[2025-12-09 11:43:43] [MONITOR] conns=2033 (estab=2033, syn=0, tw=4376) | Level: current=2, target=2
+[2025-12-09 11:43:43] [RESET] Connections stabilized at appropriate level
+[2025-12-09 11:43:48] [MONITOR] conns=2032 (estab=2032, syn=0, tw=4182) | Level: current=2, target=2
+[2025-12-09 11:43:54] [MONITOR] conns=2032 (estab=2032, syn=0, tw=4487) | Level: current=2, target=2
+[2025-12-09 11:43:59] [MONITOR] conns=2032 (estab=2032, syn=0, tw=4032) | Level: current=2, target=2
+[2025-12-09 11:44:04] [MONITOR] conns=2032 (estab=2032, syn=0, tw=3924) | Level: current=2, target=2
+[2025-12-09 11:44:09] [MONITOR] conns=2032 (estab=2032, syn=0, tw=4260) | Level: current=2, target=2
+[2025-12-09 11:44:14] [MONITOR] conns=15 (estab=15, syn=0, tw=4878) | Level: current=2, target=1
+[2025-12-09 11:44:14] [STABLE] Connections below threshold (15 < 700), stable_count=1/6
+[2025-12-09 11:44:19] [MONITOR] conns=2040 (estab=2040, syn=0, tw=4483) | Level: current=2, target=2
+[2025-12-09 11:44:19] [RESET] Connections stabilized at appropriate level
+[2025-12-09 11:44:25] [MONITOR] conns=2040 (estab=2040, syn=0, tw=4439) | Level: current=2, target=2
+[2025-12-09 11:44:30] [MONITOR] conns=2040 (estab=2040, syn=0, tw=4707) | Level: current=2, target=2
+[2025-12-09 11:44:35] [MONITOR] conns=2039 (estab=2039, syn=0, tw=4546) | Level: current=2, target=2
+[2025-12-09 11:44:40] [MONITOR] conns=15 (estab=15, syn=0, tw=5068) | Level: current=2, target=1
+[2025-12-09 11:44:40] [STABLE] Connections below threshold (15 < 700), stable_count=1/6
+[2025-12-09 11:44:45] [MONITOR] conns=2049 (estab=2049, syn=0, tw=5070) | Level: current=2, target=2
+[2025-12-09 11:44:45] [RESET] Connections stabilized at appropriate level
+[2025-12-09 11:44:50] [MONITOR] conns=2049 (estab=2049, syn=0, tw=5449) | Level: current=2, target=2
+[2025-12-09 11:44:56] [MONITOR] conns=2052 (estab=2052, syn=0, tw=5314) | Level: current=2, target=2
+[2025-12-09 11:45:01] [MONITOR] conns=2053 (estab=2053, syn=0, tw=5284) | Level: current=2, target=2
+[2025-12-09 11:45:06] [MONITOR] conns=18 (estab=18, syn=0, tw=5409) | Level: current=2, target=1
+[2025-12-09 11:45:06] [STABLE] Connections below threshold (18 < 700), stable_count=1/6
+[2025-12-09 11:45:11] [MONITOR] conns=1018 (estab=1018, syn=0, tw=4874) | Level: current=2, target=2
+[2025-12-09 11:45:11] [RESET] Connections stabilized at appropriate level
+[2025-12-09 11:45:16] [MONITOR] conns=1018 (estab=1018, syn=0, tw=4546) | Level: current=2, target=2
+[2025-12-09 11:45:21] [MONITOR] conns=1018 (estab=1018, syn=0, tw=4929) | Level: current=2, target=2
+[2025-12-09 11:45:26] [MONITOR] conns=1018 (estab=1018, syn=0, tw=5296) | Level: current=2, target=2
+[2025-12-09 11:45:31] [MONITOR] conns=18 (estab=18, syn=0, tw=4983) | Level: current=2, target=1
+[2025-12-09 11:45:31] [STABLE] Connections below threshold (18 < 700), stable_count=1/6
+[2025-12-09 11:45:37] [MONITOR] conns=18 (estab=18, syn=0, tw=4251) | Level: current=2, target=1
+[2025-12-09 11:45:37] [STABLE] Connections below threshold (18 < 700), stable_count=2/6
+[2025-12-09 11:45:42] [MONITOR] conns=18 (estab=18, syn=0, tw=3830) | Level: current=2, target=1
+[2025-12-09 11:45:42] [STABLE] Connections below threshold (18 < 700), stable_count=3/6
+[2025-12-09 11:45:47] [MONITOR] conns=18 (estab=18, syn=0, tw=3828) | Level: current=2, target=1
+[2025-12-09 11:45:47] [STABLE] Connections below threshold (18 < 700), stable_count=4/6
+[2025-12-09 11:45:52] [MONITOR] conns=18 (estab=18, syn=0, tw=3553) | Level: current=2, target=1
+[2025-12-09 11:45:52] [STABLE] Connections below threshold (18 < 700), stable_count=5/6
+[2025-12-09 11:45:57] [MONITOR] conns=17 (estab=17, syn=0, tw=2898) | Level: current=2, target=1
+[2025-12-09 11:45:57] [STABLE] Connections below threshold (17 < 700), stable_count=6/6
+[2025-12-09 11:45:57] [SCALE_DOWN] Scaling down to Level 1
+[2025-12-09 11:45:57] [TUNING] Applying Level 1 (stable for 6 cycles)
+[2025-12-09 11:45:57] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-09 11:46:02] [MONITOR] conns=18 (estab=18, syn=0, tw=2405) | Level: current=1, target=1
+[2025-12-09 11:46:07] [MONITOR] conns=18 (estab=18, syn=0, tw=1993) | Level: current=1, target=1
+[2025-12-09 11:46:13] [MONITOR] conns=18 (estab=18, syn=0, tw=1925) | Level: current=1, target=1
+[2025-12-09 11:46:18] [MONITOR] conns=18 (estab=18, syn=0, tw=1114) | Level: current=1, target=1
+[2025-12-09 11:46:23] [MONITOR] conns=18 (estab=18, syn=0, tw=709) | Level: current=1, target=1
+[2025-12-09 11:46:28] [MONITOR] conns=18 (estab=18, syn=0, tw=298) | Level: current=1, target=1
+[2025-12-09 11:46:33] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:46:38] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:46:43] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:46:48] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:46:53] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:46:58] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:47:04] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:47:09] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:47:14] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:47:19] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:47:24] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:47:29] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:47:34] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:47:39] [MONITOR] conns=1019 (estab=1019, syn=0, tw=289) | Level: current=1, target=2
+[2025-12-09 11:47:39] [SCALE_UP] Connections increased: 1019 requires Level 2
+[2025-12-09 11:47:39] [TUNING] Applying Level 2 (connections=1019)
+[2025-12-09 11:47:40] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-09 11:47:45] [MONITOR] conns=1018 (estab=1018, syn=0, tw=838) | Level: current=2, target=2
+[2025-12-09 11:47:50] [MONITOR] conns=1018 (estab=1018, syn=0, tw=1522) | Level: current=2, target=2
+[2025-12-09 11:47:55] [MONITOR] conns=1018 (estab=1018, syn=0, tw=2115) | Level: current=2, target=2
+[2025-12-09 11:48:00] [MONITOR] conns=1020 (estab=1020, syn=0, tw=2666) | Level: current=2, target=2
+[2025-12-09 11:48:05] [MONITOR] conns=18 (estab=18, syn=0, tw=3341) | Level: current=2, target=1
+[2025-12-09 11:48:05] [STABLE] Connections below threshold (18 < 700), stable_count=1/6
+[2025-12-09 11:48:11] [MONITOR] conns=4018 (estab=4018, syn=0, tw=2925) | Level: current=2, target=2
+[2025-12-09 11:48:11] [RESET] Connections stabilized at appropriate level
+[2025-12-09 11:48:16] [MONITOR] conns=4018 (estab=4018, syn=0, tw=2929) | Level: current=2, target=2
+[2025-12-09 11:48:21] [MONITOR] conns=4018 (estab=4018, syn=0, tw=2967) | Level: current=2, target=2
+[2025-12-09 11:48:26] [MONITOR] conns=4018 (estab=4018, syn=0, tw=3257) | Level: current=2, target=2
+[2025-12-09 11:48:31] [MONITOR] conns=4019 (estab=4019, syn=0, tw=4425) | Level: current=2, target=2
+[2025-12-09 11:48:37] [MONITOR] conns=4019 (estab=4019, syn=0, tw=4681) | Level: current=2, target=2
+[2025-12-09 11:48:42] [MONITOR] conns=19 (estab=19, syn=0, tw=5299) | Level: current=2, target=1
+[2025-12-09 11:48:42] [STABLE] Connections below threshold (19 < 700), stable_count=1/6
+[2025-12-09 11:48:47] [MONITOR] conns=10019 (estab=10019, syn=0, tw=4327) | Level: current=2, target=3
+[2025-12-09 11:48:47] [SCALE_UP] Connections increased: 10019 requires Level 3
+[2025-12-09 11:48:47] [TUNING] Applying Level 3 (connections=10019)
+[2025-12-09 11:48:48] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2025-12-09 11:48:53] [MONITOR] conns=10020 (estab=10020, syn=0, tw=4029) | Level: current=3, target=3
+[2025-12-09 11:48:58] [MONITOR] conns=10019 (estab=10019, syn=0, tw=3422) | Level: current=3, target=3
+[2025-12-09 11:49:03] [MONITOR] conns=10019 (estab=10019, syn=0, tw=3073) | Level: current=3, target=3
+[2025-12-09 11:49:09] [MONITOR] conns=10019 (estab=10019, syn=0, tw=2735) | Level: current=3, target=3
+[2025-12-09 11:49:14] [MONITOR] conns=10020 (estab=10020, syn=0, tw=2739) | Level: current=3, target=3
+[2025-12-09 11:49:19] [MONITOR] conns=19 (estab=19, syn=0, tw=4769) | Level: current=3, target=1
+[2025-12-09 11:49:19] [STABLE] Connections below threshold (19 < 3500), stable_count=1/6
+[2025-12-09 11:49:24] [MONITOR] conns=20012 (estab=20012, syn=0, tw=3321) | Level: current=3, target=4
+[2025-12-09 11:49:24] [SCALE_UP] Connections increased: 20012 requires Level 4
+[2025-12-09 11:49:24] [TUNING] Applying Level 4 (connections=20012)
+[2025-12-09 11:49:25] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-09 11:49:30] [MONITOR] conns=20012 (estab=20012, syn=0, tw=2289) | Level: current=4, target=4
+[2025-12-09 11:49:36] [MONITOR] conns=20011 (estab=20011, syn=0, tw=1980) | Level: current=4, target=4
+[2025-12-09 11:49:41] [MONITOR] conns=20011 (estab=20011, syn=0, tw=1895) | Level: current=4, target=4
+[2025-12-09 11:49:46] [MONITOR] conns=20011 (estab=20011, syn=0, tw=1458) | Level: current=4, target=4
+[2025-12-09 11:49:51] [MONITOR] conns=19 (estab=19, syn=0, tw=4112) | Level: current=4, target=1
+[2025-12-09 11:49:51] [STABLE] Connections below threshold (19 < 10500), stable_count=1/6
+[2025-12-09 11:49:56] [MONITOR] conns=30019 (estab=30019, syn=0, tw=2254) | Level: current=4, target=5
+[2025-12-09 11:49:56] [SCALE_UP] Connections increased: 30019 requires Level 5
+[2025-12-09 11:49:56] [TUNING] Applying Level 5 (connections=30019)
+[2025-12-09 11:49:57] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-09 11:50:02] [MONITOR] conns=30018 (estab=30018, syn=0, tw=2254) | Level: current=5, target=5
+[2025-12-09 11:50:08] [MONITOR] conns=30018 (estab=30018, syn=0, tw=2236) | Level: current=5, target=5
+[2025-12-09 11:50:13] [MONITOR] conns=30018 (estab=30018, syn=0, tw=2217) | Level: current=5, target=5
+[2025-12-09 11:50:18] [MONITOR] conns=30018 (estab=30018, syn=0, tw=2217) | Level: current=5, target=5
+[2025-12-09 11:50:23] [MONITOR] conns=30018 (estab=30018, syn=0, tw=1473) | Level: current=5, target=5
+[2025-12-09 11:50:28] [MONITOR] conns=17 (estab=17, syn=0, tw=5357) | Level: current=5, target=1
+[2025-12-09 11:50:28] [STABLE] Connections below threshold (17 < 21000), stable_count=1/6
+[2025-12-09 11:50:34] [MONITOR] conns=16017 (estab=16017, syn=0, tw=4027) | Level: current=5, target=4
+[2025-12-09 11:50:34] [STABLE] Connections below threshold (16017 < 21000), stable_count=2/6
+[2025-12-09 11:50:39] [MONITOR] conns=16016 (estab=16016, syn=0, tw=4027) | Level: current=5, target=4
+[2025-12-09 11:50:39] [STABLE] Connections below threshold (16016 < 21000), stable_count=3/6
+[2025-12-09 11:50:44] [MONITOR] conns=16017 (estab=16017, syn=0, tw=4060) | Level: current=5, target=4
+[2025-12-09 11:50:44] [STABLE] Connections below threshold (16017 < 21000), stable_count=4/6
+[2025-12-09 11:50:49] [MONITOR] conns=16017 (estab=16017, syn=0, tw=4060) | Level: current=5, target=4
+[2025-12-09 11:50:49] [STABLE] Connections below threshold (16017 < 21000), stable_count=5/6
+[2025-12-09 11:50:55] [MONITOR] conns=17 (estab=17, syn=0, tw=6954) | Level: current=5, target=1
+[2025-12-09 11:50:55] [STABLE] Connections below threshold (17 < 21000), stable_count=6/6
+[2025-12-09 11:50:55] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-09 11:50:55] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-09 11:50:55] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-09 11:51:00] [MONITOR] conns=6017 (estab=6017, syn=0, tw=6270) | Level: current=4, target=3
+[2025-12-09 11:51:00] [STABLE] Connections below threshold (6017 < 10500), stable_count=1/6
+[2025-12-09 11:51:05] [MONITOR] conns=6017 (estab=6017, syn=0, tw=6275) | Level: current=4, target=3
+[2025-12-09 11:51:05] [STABLE] Connections below threshold (6017 < 10500), stable_count=2/6
+[2025-12-09 11:51:11] [MONITOR] conns=6016 (estab=6016, syn=0, tw=6520) | Level: current=4, target=3
+[2025-12-09 11:51:11] [STABLE] Connections below threshold (6016 < 10500), stable_count=3/6
+[2025-12-09 11:51:16] [MONITOR] conns=6017 (estab=6017, syn=0, tw=7135) | Level: current=4, target=3
+[2025-12-09 11:51:16] [STABLE] Connections below threshold (6017 < 10500), stable_count=4/6
+[2025-12-09 11:51:21] [MONITOR] conns=19 (estab=19, syn=0, tw=7766) | Level: current=4, target=1
+[2025-12-09 11:51:21] [STABLE] Connections below threshold (19 < 10500), stable_count=5/6
+[2025-12-09 11:51:26] [MONITOR] conns=1019 (estab=1019, syn=0, tw=7974) | Level: current=4, target=2
+[2025-12-09 11:51:26] [STABLE] Connections below threshold (1019 < 10500), stable_count=6/6
+[2025-12-09 11:51:26] [SCALE_DOWN] Scaling down to Level 3
+[2025-12-09 11:51:26] [TUNING] Applying Level 3 (stable for 6 cycles)
+[2025-12-09 11:51:26] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2025-12-09 11:51:31] [MONITOR] conns=1018 (estab=1018, syn=0, tw=5964) | Level: current=3, target=2
+[2025-12-09 11:51:31] [STABLE] Connections below threshold (1018 < 3500), stable_count=1/6
+[2025-12-09 11:51:37] [MONITOR] conns=1019 (estab=1019, syn=0, tw=6421) | Level: current=3, target=2
+[2025-12-09 11:51:37] [STABLE] Connections below threshold (1019 < 3500), stable_count=2/6
+[2025-12-09 11:51:42] [MONITOR] conns=19 (estab=19, syn=0, tw=6890) | Level: current=3, target=1
+[2025-12-09 11:51:42] [STABLE] Connections below threshold (19 < 3500), stable_count=3/6
+[2025-12-09 11:51:47] [MONITOR] conns=19 (estab=19, syn=0, tw=6858) | Level: current=3, target=1
+[2025-12-09 11:51:47] [STABLE] Connections below threshold (19 < 3500), stable_count=4/6
+[2025-12-09 11:51:52] [MONITOR] conns=19 (estab=19, syn=0, tw=6858) | Level: current=3, target=1
+[2025-12-09 11:51:52] [STABLE] Connections below threshold (19 < 3500), stable_count=5/6
+[2025-12-09 11:51:57] [MONITOR] conns=20 (estab=20, syn=0, tw=3644) | Level: current=3, target=1
+[2025-12-09 11:51:57] [STABLE] Connections below threshold (20 < 3500), stable_count=6/6
+[2025-12-09 11:51:57] [SCALE_DOWN] Scaling down to Level 2
+[2025-12-09 11:51:57] [TUNING] Applying Level 2 (stable for 6 cycles)
+[2025-12-09 11:51:57] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-09 11:52:01] [INFO] Auto-tuner stopped
+[2025-12-09 11:59:33] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-09 11:59:33] [INFO] Starting at Level 1
+[2025-12-09 11:59:33] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-09 11:59:33] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-09 11:59:33] [MONITOR] conns=18 (estab=18, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 11:59:38] [MONITOR] conns=18 (estab=18, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 11:59:43] [MONITOR] conns=18 (estab=18, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 11:59:48] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:59:53] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 11:59:58] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 12:00:03] [MONITOR] conns=17 (estab=17, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 12:00:09] [MONITOR] conns=17 (estab=17, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 12:00:14] [MONITOR] conns=17 (estab=17, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 12:00:19] [MONITOR] conns=17 (estab=17, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 12:00:24] [MONITOR] conns=17 (estab=17, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 12:00:29] [MONITOR] conns=17 (estab=17, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 12:00:34] [MONITOR] conns=17 (estab=17, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 12:00:39] [MONITOR] conns=17 (estab=17, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 12:00:43] [INFO] Auto-tuner stopped
+[2025-12-09 12:29:47] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-09 12:29:47] [INFO] Starting at Level 1
+[2025-12-09 12:29:47] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-09 12:29:47] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-09 12:29:47] [MONITOR] conns=17 (estab=17, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 12:29:52] [MONITOR] conns=17 (estab=17, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 12:29:57] [MONITOR] conns=1017 (estab=1017, syn=0, tw=162) | Level: current=1, target=2
+[2025-12-09 12:29:57] [SCALE_UP] Connections increased: 1017 requires Level 2
+[2025-12-09 12:29:57] [TUNING] Applying Level 2 (connections=1017)
+[2025-12-09 12:29:58] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-09 12:30:03] [MONITOR] conns=1016 (estab=1016, syn=0, tw=684) | Level: current=2, target=2
+[2025-12-09 12:30:08] [MONITOR] conns=1016 (estab=1016, syn=0, tw=1238) | Level: current=2, target=2
+[2025-12-09 12:30:13] [MONITOR] conns=1016 (estab=1016, syn=0, tw=1849) | Level: current=2, target=2
+[2025-12-09 12:30:19] [MONITOR] conns=1016 (estab=1016, syn=0, tw=2540) | Level: current=2, target=2
+[2025-12-09 12:30:24] [MONITOR] conns=1016 (estab=1016, syn=0, tw=2998) | Level: current=2, target=2
+[2025-12-09 12:30:29] [MONITOR] conns=16 (estab=16, syn=0, tw=3226) | Level: current=2, target=1
+[2025-12-09 12:30:29] [STABLE] Connections below threshold (16 < 700), stable_count=1/6
+[2025-12-09 12:30:34] [MONITOR] conns=4016 (estab=4016, syn=0, tw=2832) | Level: current=2, target=2
+[2025-12-09 12:30:34] [RESET] Connections stabilized at appropriate level
+[2025-12-09 12:30:39] [MONITOR] conns=4016 (estab=4016, syn=0, tw=2894) | Level: current=2, target=2
+[2025-12-09 12:30:44] [MONITOR] conns=4015 (estab=4015, syn=0, tw=3194) | Level: current=2, target=2
+[2025-12-09 12:30:50] [MONITOR] conns=4016 (estab=4016, syn=0, tw=3959) | Level: current=2, target=2
+[2025-12-09 12:30:55] [MONITOR] conns=4015 (estab=4015, syn=0, tw=4313) | Level: current=2, target=2
+[2025-12-09 12:31:00] [MONITOR] conns=1465 (estab=1465, syn=0, tw=4924) | Level: current=2, target=2
+[2025-12-09 12:31:05] [MONITOR] conns=1017 (estab=1017, syn=0, tw=4071) | Level: current=2, target=2
+[2025-12-09 12:31:10] [MONITOR] conns=10015 (estab=10015, syn=0, tw=3446) | Level: current=2, target=3
+[2025-12-09 12:31:10] [SCALE_UP] Connections increased: 10015 requires Level 3
+[2025-12-09 12:31:10] [TUNING] Applying Level 3 (connections=10015)
+[2025-12-09 12:31:11] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2025-12-09 12:31:16] [MONITOR] conns=10015 (estab=10015, syn=0, tw=3126) | Level: current=3, target=3
+[2025-12-09 12:31:21] [MONITOR] conns=10014 (estab=10014, syn=0, tw=2506) | Level: current=3, target=3
+[2025-12-09 12:31:26] [MONITOR] conns=10015 (estab=10015, syn=0, tw=2271) | Level: current=3, target=3
+[2025-12-09 12:31:31] [MONITOR] conns=10015 (estab=10015, syn=0, tw=2192) | Level: current=3, target=3
+[2025-12-09 12:31:36] [MONITOR] conns=17 (estab=17, syn=0, tw=2239) | Level: current=3, target=1
+[2025-12-09 12:31:36] [STABLE] Connections below threshold (17 < 3500), stable_count=1/6
+[2025-12-09 12:31:42] [MONITOR] conns=20008 (estab=20008, syn=0, tw=1252) | Level: current=3, target=4
+[2025-12-09 12:31:42] [SCALE_UP] Connections increased: 20008 requires Level 4
+[2025-12-09 12:31:42] [TUNING] Applying Level 4 (connections=20008)
+[2025-12-09 12:31:42] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-09 12:31:47] [MONITOR] conns=20008 (estab=20008, syn=0, tw=1100) | Level: current=4, target=4
+[2025-12-09 12:31:53] [MONITOR] conns=20008 (estab=20008, syn=0, tw=771) | Level: current=4, target=4
+[2025-12-09 12:31:58] [MONITOR] conns=20008 (estab=20008, syn=0, tw=327) | Level: current=4, target=4
+[2025-12-09 12:32:03] [MONITOR] conns=20008 (estab=20008, syn=0, tw=201) | Level: current=4, target=4
+[2025-12-09 12:32:08] [MONITOR] conns=20008 (estab=20008, syn=0, tw=199) | Level: current=4, target=4
+[2025-12-09 12:32:13] [MONITOR] conns=16 (estab=16, syn=0, tw=214) | Level: current=4, target=1
+[2025-12-09 12:32:13] [STABLE] Connections below threshold (16 < 10500), stable_count=1/6
+[2025-12-09 12:32:18] [MONITOR] conns=30016 (estab=30016, syn=0, tw=97) | Level: current=4, target=5
+[2025-12-09 12:32:18] [SCALE_UP] Connections increased: 30016 requires Level 5
+[2025-12-09 12:32:18] [TUNING] Applying Level 5 (connections=30016)
+[2025-12-09 12:32:19] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-09 12:32:24] [MONITOR] conns=30016 (estab=30016, syn=0, tw=63) | Level: current=5, target=5
+[2025-12-09 12:32:29] [MONITOR] conns=30016 (estab=30016, syn=0, tw=60) | Level: current=5, target=5
+[2025-12-09 12:32:34] [MONITOR] conns=30016 (estab=30016, syn=0, tw=25) | Level: current=5, target=5
+[2025-12-09 12:32:40] [MONITOR] conns=30016 (estab=30016, syn=0, tw=13) | Level: current=5, target=5
+[2025-12-09 12:32:45] [MONITOR] conns=30015 (estab=30015, syn=0, tw=12) | Level: current=5, target=5
+[2025-12-09 12:32:50] [MONITOR] conns=15 (estab=15, syn=0, tw=57) | Level: current=5, target=1
+[2025-12-09 12:32:50] [STABLE] Connections below threshold (15 < 21000), stable_count=1/6
+[2025-12-09 12:32:55] [MONITOR] conns=16015 (estab=16015, syn=0, tw=44) | Level: current=5, target=4
+[2025-12-09 12:32:55] [STABLE] Connections below threshold (16015 < 21000), stable_count=2/6
+[2025-12-09 12:33:00] [MONITOR] conns=16015 (estab=16015, syn=0, tw=68) | Level: current=5, target=4
+[2025-12-09 12:33:00] [STABLE] Connections below threshold (16015 < 21000), stable_count=3/6
+[2025-12-09 12:33:05] [MONITOR] conns=16015 (estab=16015, syn=0, tw=88) | Level: current=5, target=4
+[2025-12-09 12:33:05] [STABLE] Connections below threshold (16015 < 21000), stable_count=4/6
+[2025-12-09 12:33:11] [MONITOR] conns=16017 (estab=16017, syn=0, tw=110) | Level: current=5, target=4
+[2025-12-09 12:33:11] [STABLE] Connections below threshold (16017 < 21000), stable_count=5/6
+[2025-12-09 12:33:16] [MONITOR] conns=16 (estab=16, syn=0, tw=157) | Level: current=5, target=1
+[2025-12-09 12:33:16] [STABLE] Connections below threshold (16 < 21000), stable_count=6/6
+[2025-12-09 12:33:16] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-09 12:33:16] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-09 12:33:16] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-09 12:33:21] [MONITOR] conns=6016 (estab=6016, syn=0, tw=152) | Level: current=4, target=3
+[2025-12-09 12:33:21] [STABLE] Connections below threshold (6016 < 10500), stable_count=1/6
+[2025-12-09 12:33:27] [MONITOR] conns=6016 (estab=6016, syn=0, tw=164) | Level: current=4, target=3
+[2025-12-09 12:33:27] [STABLE] Connections below threshold (6016 < 10500), stable_count=2/6
+[2025-12-09 12:33:32] [MONITOR] conns=6016 (estab=6016, syn=0, tw=856) | Level: current=4, target=3
+[2025-12-09 12:33:32] [STABLE] Connections below threshold (6016 < 10500), stable_count=3/6
+[2025-12-09 12:33:37] [MONITOR] conns=21 (estab=21, syn=0, tw=2378) | Level: current=4, target=1
+[2025-12-09 12:33:37] [STABLE] Connections below threshold (21 < 10500), stable_count=4/6
+[2025-12-09 12:33:40] [INFO] Auto-tuner stopped
+[2025-12-09 15:41:16] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-09 15:41:16] [INFO] Starting at Level 1
+[2025-12-09 15:41:16] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-09 15:41:16] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-09 15:41:16] [MONITOR] conns=17 (estab=17, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-09 15:41:21] [MONITOR] conns=17 (estab=17, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:41:26] [MONITOR] conns=1017 (estab=1017, syn=0, tw=291) | Level: current=1, target=2
+[2025-12-09 15:41:27] [SCALE_UP] Connections increased: 1017 requires Level 2
+[2025-12-09 15:41:27] [TUNING] Applying Level 2 (connections=1017)
+[2025-12-09 15:41:27] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-09 15:41:32] [MONITOR] conns=1016 (estab=1016, syn=0, tw=840) | Level: current=2, target=2
+[2025-12-09 15:41:37] [MONITOR] conns=1016 (estab=1016, syn=0, tw=1415) | Level: current=2, target=2
+[2025-12-09 15:41:42] [MONITOR] conns=1015 (estab=1015, syn=0, tw=1940) | Level: current=2, target=2
+[2025-12-09 15:41:47] [MONITOR] conns=1015 (estab=1015, syn=0, tw=2508) | Level: current=2, target=2
+[2025-12-09 15:41:53] [MONITOR] conns=1016 (estab=1016, syn=0, tw=3000) | Level: current=2, target=2
+[2025-12-09 15:41:58] [MONITOR] conns=16 (estab=16, syn=0, tw=3050) | Level: current=2, target=1
+[2025-12-09 15:41:58] [STABLE] Connections below threshold (16 < 700), stable_count=1/6
+[2025-12-09 15:42:03] [MONITOR] conns=4015 (estab=4015, syn=0, tw=3032) | Level: current=2, target=2
+[2025-12-09 15:42:03] [RESET] Connections stabilized at appropriate level
+[2025-12-09 15:42:08] [MONITOR] conns=4016 (estab=4016, syn=0, tw=3448) | Level: current=2, target=2
+[2025-12-09 15:42:13] [MONITOR] conns=4015 (estab=4015, syn=0, tw=3927) | Level: current=2, target=2
+[2025-12-09 15:42:18] [MONITOR] conns=4015 (estab=4015, syn=0, tw=4356) | Level: current=2, target=2
+[2025-12-09 15:42:23] [MONITOR] conns=4015 (estab=4015, syn=0, tw=4779) | Level: current=2, target=2
+[2025-12-09 15:42:29] [MONITOR] conns=15 (estab=15, syn=0, tw=5156) | Level: current=2, target=1
+[2025-12-09 15:42:29] [STABLE] Connections below threshold (15 < 700), stable_count=1/6
+[2025-12-09 15:42:34] [MONITOR] conns=10015 (estab=10015, syn=0, tw=4020) | Level: current=2, target=3
+[2025-12-09 15:42:34] [SCALE_UP] Connections increased: 10015 requires Level 3
+[2025-12-09 15:42:34] [TUNING] Applying Level 3 (connections=10015)
+[2025-12-09 15:42:34] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2025-12-09 15:42:39] [MONITOR] conns=10016 (estab=10016, syn=0, tw=3636) | Level: current=3, target=3
+[2025-12-09 15:42:44] [MONITOR] conns=10015 (estab=10015, syn=0, tw=3648) | Level: current=3, target=3
+[2025-12-09 15:42:49] [MONITOR] conns=10015 (estab=10015, syn=0, tw=3767) | Level: current=3, target=3
+[2025-12-09 15:42:55] [MONITOR] conns=10015 (estab=10015, syn=0, tw=3548) | Level: current=3, target=3
+[2025-12-09 15:43:00] [MONITOR] conns=10015 (estab=10015, syn=0, tw=3904) | Level: current=3, target=3
+[2025-12-09 15:43:05] [MONITOR] conns=15 (estab=15, syn=0, tw=4104) | Level: current=3, target=1
+[2025-12-09 15:43:05] [STABLE] Connections below threshold (15 < 3500), stable_count=1/6
+[2025-12-09 15:43:10] [MONITOR] conns=20007 (estab=20007, syn=0, tw=2616) | Level: current=3, target=4
+[2025-12-09 15:43:10] [SCALE_UP] Connections increased: 20007 requires Level 4
+[2025-12-09 15:43:10] [TUNING] Applying Level 4 (connections=20007)
+[2025-12-09 15:43:11] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-09 15:43:16] [MONITOR] conns=20007 (estab=20007, syn=0, tw=2408) | Level: current=4, target=4
+[2025-12-09 15:43:21] [MONITOR] conns=20007 (estab=20007, syn=0, tw=2436) | Level: current=4, target=4
+[2025-12-09 15:43:26] [MONITOR] conns=20007 (estab=20007, syn=0, tw=2467) | Level: current=4, target=4
+[2025-12-09 15:43:31] [MONITOR] conns=20007 (estab=20007, syn=0, tw=2544) | Level: current=4, target=4
+[2025-12-09 15:43:36] [MONITOR] conns=20007 (estab=20007, syn=0, tw=2746) | Level: current=4, target=4
+[2025-12-09 15:43:41] [MONITOR] conns=15 (estab=15, syn=0, tw=2879) | Level: current=4, target=1
+[2025-12-09 15:43:41] [STABLE] Connections below threshold (15 < 10500), stable_count=1/6
+[2025-12-09 15:43:47] [MONITOR] conns=30014 (estab=30014, syn=0, tw=1420) | Level: current=4, target=5
+[2025-12-09 15:43:47] [SCALE_UP] Connections increased: 30014 requires Level 5
+[2025-12-09 15:43:47] [TUNING] Applying Level 5 (connections=30014)
+[2025-12-09 15:43:47] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-09 15:43:52] [MONITOR] conns=30014 (estab=30014, syn=0, tw=1286) | Level: current=5, target=5
+[2025-12-09 15:43:58] [MONITOR] conns=30014 (estab=30014, syn=0, tw=1245) | Level: current=5, target=5
+[2025-12-09 15:44:03] [MONITOR] conns=30014 (estab=30014, syn=0, tw=1363) | Level: current=5, target=5
+[2025-12-09 15:44:08] [MONITOR] conns=30014 (estab=30014, syn=0, tw=1318) | Level: current=5, target=5
+[2025-12-09 15:44:13] [MONITOR] conns=30014 (estab=30014, syn=0, tw=1558) | Level: current=5, target=5
+[2025-12-09 15:44:18] [MONITOR] conns=16 (estab=16, syn=0, tw=1569) | Level: current=5, target=1
+[2025-12-09 15:44:18] [STABLE] Connections below threshold (16 < 21000), stable_count=1/6
+[2025-12-09 15:44:23] [MONITOR] conns=16015 (estab=16015, syn=0, tw=1152) | Level: current=5, target=4
+[2025-12-09 15:44:23] [STABLE] Connections below threshold (16015 < 21000), stable_count=2/6
+[2025-12-09 15:44:29] [MONITOR] conns=16015 (estab=16015, syn=0, tw=1172) | Level: current=5, target=4
+[2025-12-09 15:44:29] [STABLE] Connections below threshold (16015 < 21000), stable_count=3/6
+[2025-12-09 15:44:34] [MONITOR] conns=16015 (estab=16015, syn=0, tw=1205) | Level: current=5, target=4
+[2025-12-09 15:44:34] [STABLE] Connections below threshold (16015 < 21000), stable_count=4/6
+[2025-12-09 15:44:39] [MONITOR] conns=15 (estab=15, syn=0, tw=1452) | Level: current=5, target=1
+[2025-12-09 15:44:39] [STABLE] Connections below threshold (15 < 21000), stable_count=5/6
+[2025-12-09 15:44:44] [MONITOR] conns=2049 (estab=2049, syn=0, tw=1249) | Level: current=5, target=2
+[2025-12-09 15:44:44] [STABLE] Connections below threshold (2049 < 21000), stable_count=6/6
+[2025-12-09 15:44:44] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-09 15:44:44] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-09 15:44:44] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-09 15:44:50] [MONITOR] conns=6015 (estab=6015, syn=0, tw=1288) | Level: current=4, target=3
+[2025-12-09 15:44:50] [STABLE] Connections below threshold (6015 < 10500), stable_count=1/6
+[2025-12-09 15:44:55] [MONITOR] conns=6018 (estab=6018, syn=0, tw=1641) | Level: current=4, target=3
+[2025-12-09 15:44:55] [STABLE] Connections below threshold (6018 < 10500), stable_count=2/6
+[2025-12-09 15:45:00] [MONITOR] conns=6015 (estab=6015, syn=0, tw=2102) | Level: current=4, target=3
+[2025-12-09 15:45:00] [STABLE] Connections below threshold (6015 < 10500), stable_count=3/6
+[2025-12-09 15:45:05] [MONITOR] conns=15 (estab=15, syn=0, tw=2541) | Level: current=4, target=1
+[2025-12-09 15:45:05] [STABLE] Connections below threshold (15 < 10500), stable_count=4/6
+[2025-12-09 15:45:10] [MONITOR] conns=1015 (estab=1015, syn=0, tw=2411) | Level: current=4, target=2
+[2025-12-09 15:45:10] [STABLE] Connections below threshold (1015 < 10500), stable_count=5/6
+[2025-12-09 15:45:15] [MONITOR] conns=1015 (estab=1015, syn=0, tw=2675) | Level: current=4, target=2
+[2025-12-09 15:45:15] [STABLE] Connections below threshold (1015 < 10500), stable_count=6/6
+[2025-12-09 15:45:15] [SCALE_DOWN] Scaling down to Level 3
+[2025-12-09 15:45:15] [TUNING] Applying Level 3 (stable for 6 cycles)
+[2025-12-09 15:45:15] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2025-12-09 15:45:21] [MONITOR] conns=1015 (estab=1015, syn=0, tw=3135) | Level: current=3, target=2
+[2025-12-09 15:45:21] [STABLE] Connections below threshold (1015 < 3500), stable_count=1/6
+[2025-12-09 15:45:26] [MONITOR] conns=1014 (estab=1014, syn=0, tw=3545) | Level: current=3, target=2
+[2025-12-09 15:45:26] [STABLE] Connections below threshold (1014 < 3500), stable_count=2/6
+[2025-12-09 15:45:31] [MONITOR] conns=14 (estab=14, syn=0, tw=3799) | Level: current=3, target=1
+[2025-12-09 15:45:31] [STABLE] Connections below threshold (14 < 3500), stable_count=3/6
+[2025-12-09 15:45:36] [MONITOR] conns=14 (estab=14, syn=0, tw=3689) | Level: current=3, target=1
+[2025-12-09 15:45:36] [STABLE] Connections below threshold (14 < 3500), stable_count=4/6
+[2025-12-09 15:45:41] [MONITOR] conns=14 (estab=14, syn=0, tw=3569) | Level: current=3, target=1
+[2025-12-09 15:45:41] [STABLE] Connections below threshold (14 < 3500), stable_count=5/6
+[2025-12-09 15:45:46] [MONITOR] conns=14 (estab=14, syn=0, tw=3439) | Level: current=3, target=1
+[2025-12-09 15:45:46] [STABLE] Connections below threshold (14 < 3500), stable_count=6/6
+[2025-12-09 15:45:46] [SCALE_DOWN] Scaling down to Level 2
+[2025-12-09 15:45:46] [TUNING] Applying Level 2 (stable for 6 cycles)
+[2025-12-09 15:45:46] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-09 15:45:51] [MONITOR] conns=14 (estab=14, syn=0, tw=3227) | Level: current=2, target=1
+[2025-12-09 15:45:51] [STABLE] Connections below threshold (14 < 700), stable_count=1/6
+[2025-12-09 15:45:57] [MONITOR] conns=14 (estab=14, syn=0, tw=2953) | Level: current=2, target=1
+[2025-12-09 15:45:57] [STABLE] Connections below threshold (14 < 700), stable_count=2/6
+[2025-12-09 15:46:02] [MONITOR] conns=15 (estab=15, syn=0, tw=2534) | Level: current=2, target=1
+[2025-12-09 15:46:02] [STABLE] Connections below threshold (15 < 700), stable_count=3/6
+[2025-12-09 15:46:07] [MONITOR] conns=14 (estab=14, syn=0, tw=1934) | Level: current=2, target=1
+[2025-12-09 15:46:07] [STABLE] Connections below threshold (14 < 700), stable_count=4/6
+[2025-12-09 15:46:12] [MONITOR] conns=14 (estab=14, syn=0, tw=1841) | Level: current=2, target=1
+[2025-12-09 15:46:12] [STABLE] Connections below threshold (14 < 700), stable_count=5/6
+[2025-12-09 15:46:17] [MONITOR] conns=14 (estab=14, syn=0, tw=1434) | Level: current=2, target=1
+[2025-12-09 15:46:17] [STABLE] Connections below threshold (14 < 700), stable_count=6/6
+[2025-12-09 15:46:17] [SCALE_DOWN] Scaling down to Level 1
+[2025-12-09 15:46:17] [TUNING] Applying Level 1 (stable for 6 cycles)
+[2025-12-09 15:46:17] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-09 15:46:22] [MONITOR] conns=14 (estab=14, syn=0, tw=1052) | Level: current=1, target=1
+[2025-12-09 15:46:28] [MONITOR] conns=14 (estab=14, syn=0, tw=267) | Level: current=1, target=1
+[2025-12-09 15:46:33] [MONITOR] conns=14 (estab=14, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:46:38] [MONITOR] conns=14 (estab=14, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:46:43] [MONITOR] conns=14 (estab=14, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:46:48] [MONITOR] conns=14 (estab=14, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:46:53] [MONITOR] conns=15 (estab=15, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:46:58] [MONITOR] conns=15 (estab=15, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:47:03] [MONITOR] conns=15 (estab=15, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:47:08] [MONITOR] conns=18 (estab=18, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:47:13] [MONITOR] conns=18 (estab=18, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:47:18] [MONITOR] conns=18 (estab=18, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:47:24] [MONITOR] conns=20 (estab=20, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:47:29] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:47:34] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:47:39] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:47:44] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:47:49] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:47:54] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:47:59] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:48:04] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:48:10] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:48:15] [MONITOR] conns=21 (estab=21, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:48:20] [MONITOR] conns=21 (estab=21, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:48:25] [MONITOR] conns=21 (estab=21, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:48:30] [MONITOR] conns=21 (estab=21, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:48:35] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:48:40] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:48:45] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:48:50] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:48:55] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:49:01] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:49:06] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:49:11] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:49:16] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:49:21] [MONITOR] conns=23 (estab=23, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:49:26] [MONITOR] conns=20 (estab=20, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:49:31] [MONITOR] conns=20 (estab=20, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:49:36] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:49:41] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:49:46] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:49:52] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:49:57] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:50:02] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:50:07] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:50:12] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:50:17] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:50:22] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:50:27] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:50:32] [MONITOR] conns=19 (estab=19, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:50:37] [MONITOR] conns=19 (estab=19, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:50:42] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:50:48] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:50:53] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:50:58] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:51:03] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:51:08] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:51:13] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:51:18] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:51:23] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:51:28] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:51:33] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:51:39] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:51:44] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:51:49] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:51:54] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:51:59] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:52:04] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:52:09] [MONITOR] conns=19 (estab=19, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:52:14] [MONITOR] conns=21 (estab=21, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:52:19] [MONITOR] conns=21 (estab=21, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:52:24] [MONITOR] conns=21 (estab=21, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:52:30] [MONITOR] conns=20 (estab=20, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-09 15:52:35] [MONITOR] conns=20 (estab=20, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:52:40] [MONITOR] conns=20 (estab=20, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:52:45] [MONITOR] conns=20 (estab=20, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:52:50] [MONITOR] conns=22 (estab=22, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:52:55] [MONITOR] conns=21 (estab=21, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:53:00] [MONITOR] conns=21 (estab=21, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:53:05] [MONITOR] conns=25 (estab=25, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:53:10] [MONITOR] conns=21 (estab=21, syn=0, tw=6) | Level: current=1, target=1
+[2025-12-09 15:53:15] [MONITOR] conns=21 (estab=21, syn=0, tw=5) | Level: current=1, target=1
+[2025-12-09 15:53:21] [MONITOR] conns=21 (estab=21, syn=0, tw=5) | Level: current=1, target=1
+[2025-12-09 15:53:26] [MONITOR] conns=22 (estab=22, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-09 15:53:31] [MONITOR] conns=22 (estab=22, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-09 15:53:36] [MONITOR] conns=22 (estab=22, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-09 15:53:41] [MONITOR] conns=22 (estab=22, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-09 15:53:46] [MONITOR] conns=22 (estab=22, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-09 15:53:51] [MONITOR] conns=22 (estab=22, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-09 15:53:56] [MONITOR] conns=21 (estab=21, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-09 15:54:01] [MONITOR] conns=21 (estab=21, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-09 15:54:06] [MONITOR] conns=21 (estab=21, syn=0, tw=4) | Level: current=1, target=1
+[2025-12-09 15:54:11] [MONITOR] conns=21 (estab=21, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:54:17] [MONITOR] conns=21 (estab=21, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:54:22] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:54:27] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:54:32] [MONITOR] conns=20 (estab=20, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:54:37] [MONITOR] conns=22 (estab=22, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:54:42] [MONITOR] conns=22 (estab=22, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:54:47] [MONITOR] conns=22 (estab=22, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:54:52] [MONITOR] conns=22 (estab=22, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:54:57] [MONITOR] conns=21 (estab=21, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:55:02] [MONITOR] conns=19 (estab=19, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:55:08] [MONITOR] conns=19 (estab=19, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:55:13] [MONITOR] conns=19 (estab=19, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:55:18] [MONITOR] conns=19 (estab=19, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:55:23] [MONITOR] conns=18 (estab=18, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:55:28] [MONITOR] conns=18 (estab=18, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:55:33] [MONITOR] conns=18 (estab=18, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:55:38] [MONITOR] conns=17 (estab=17, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:55:43] [MONITOR] conns=19 (estab=19, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:55:48] [MONITOR] conns=17 (estab=17, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-09 15:55:53] [MONITOR] conns=18 (estab=18, syn=0, tw=3) | Level: current=1, target=1
+[2025-12-09 15:55:59] [MONITOR] conns=18 (estab=18, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:56:04] [MONITOR] conns=17 (estab=17, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:56:09] [MONITOR] conns=17 (estab=17, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:56:14] [MONITOR] conns=16 (estab=16, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:56:19] [MONITOR] conns=16 (estab=16, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:56:24] [MONITOR] conns=16 (estab=16, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:56:29] [MONITOR] conns=16 (estab=16, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:56:34] [MONITOR] conns=16 (estab=16, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:56:39] [MONITOR] conns=16 (estab=16, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:56:44] [MONITOR] conns=16 (estab=16, syn=0, tw=2) | Level: current=1, target=1
+[2025-12-09 15:56:50] [MONITOR] conns=16 (estab=16, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:56:55] [MONITOR] conns=15 (estab=15, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:57:00] [MONITOR] conns=16 (estab=16, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:57:05] [MONITOR] conns=16 (estab=16, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:57:10] [MONITOR] conns=16 (estab=16, syn=0, tw=1) | Level: current=1, target=1
+[2025-12-09 15:57:15] [MONITOR] conns=15 (estab=15, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:57:20] [MONITOR] conns=15 (estab=15, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:57:25] [MONITOR] conns=15 (estab=15, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:57:30] [MONITOR] conns=15 (estab=15, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:57:35] [MONITOR] conns=16 (estab=16, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:57:40] [MONITOR] conns=15 (estab=15, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:57:46] [MONITOR] conns=15 (estab=15, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:57:51] [MONITOR] conns=15 (estab=15, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:57:56] [MONITOR] conns=15 (estab=15, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:58:01] [MONITOR] conns=19 (estab=19, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:58:06] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:58:11] [MONITOR] conns=18 (estab=18, syn=0, tw=0) | Level: current=1, target=1
+[2025-12-09 15:58:12] [INFO] Auto-tuner stopped
+[2025-12-19 00:40:25] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-19 00:40:25] [INFO] Starting at Level 1
+[2025-12-19 00:40:25] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-19 00:40:25] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-19 00:40:25] [MONITOR] conns=6 (estab=6, syn=0, tw=3649) | Level: current=1, target=1
+[2025-12-19 00:40:25] [ALERT] Listen queue overflow detected! Scaling up immediately
+[2025-12-19 00:40:25] [TUNING] Applying Level 2 (listen_overflow=2791)
+[2025-12-19 00:40:25] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-19 00:40:31] [MONITOR] conns=1006 (estab=1006, syn=0, tw=3460) | Level: current=2, target=2
+[2025-12-19 00:40:31] [ALERT] Listen queue overflow detected! Scaling up immediately
+[2025-12-19 00:40:31] [TUNING] Applying Level 3 (listen_overflow=2791)
+[2025-12-19 00:40:31] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2025-12-19 00:40:36] [MONITOR] conns=1006 (estab=1006, syn=0, tw=3745) | Level: current=3, target=2
+[2025-12-19 00:40:36] [STABLE] Connections below threshold (1006 < 3500), stable_count=1/6
+[2025-12-19 00:40:36] [ALERT] Listen queue overflow detected! Scaling up immediately
+[2025-12-19 00:40:36] [TUNING] Applying Level 4 (listen_overflow=2791)
+[2025-12-19 00:40:36] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 00:40:41] [MONITOR] conns=1006 (estab=1006, syn=0, tw=3997) | Level: current=4, target=2
+[2025-12-19 00:40:41] [STABLE] Connections below threshold (1006 < 10500), stable_count=1/6
+[2025-12-19 00:40:41] [ALERT] Listen queue overflow detected! Scaling up immediately
+[2025-12-19 00:40:41] [TUNING] Applying Level 5 (listen_overflow=2791)
+[2025-12-19 00:40:42] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-19 00:40:47] [MONITOR] conns=1006 (estab=1006, syn=0, tw=4228) | Level: current=5, target=2
+[2025-12-19 00:40:47] [STABLE] Connections below threshold (1006 < 21000), stable_count=1/6
+[2025-12-19 00:40:52] [MONITOR] conns=1006 (estab=1006, syn=0, tw=4279) | Level: current=5, target=2
+[2025-12-19 00:40:52] [STABLE] Connections below threshold (1006 < 21000), stable_count=2/6
+[2025-12-19 00:40:57] [MONITOR] conns=1006 (estab=1006, syn=0, tw=4436) | Level: current=5, target=2
+[2025-12-19 00:40:57] [STABLE] Connections below threshold (1006 < 21000), stable_count=3/6
+[2025-12-19 00:41:02] [MONITOR] conns=6 (estab=6, syn=0, tw=4651) | Level: current=5, target=1
+[2025-12-19 00:41:02] [STABLE] Connections below threshold (6 < 21000), stable_count=4/6
+[2025-12-19 00:41:08] [MONITOR] conns=4006 (estab=4006, syn=0, tw=4386) | Level: current=5, target=2
+[2025-12-19 00:41:08] [STABLE] Connections below threshold (4006 < 21000), stable_count=5/6
+[2025-12-19 00:41:13] [MONITOR] conns=4006 (estab=4006, syn=0, tw=3941) | Level: current=5, target=2
+[2025-12-19 00:41:13] [STABLE] Connections below threshold (4006 < 21000), stable_count=6/6
+[2025-12-19 00:41:13] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-19 00:41:13] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-19 00:41:13] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 00:41:13] [ALERT] Listen queue overflow detected! Scaling up immediately
+[2025-12-19 00:41:13] [TUNING] Applying Level 5 (listen_overflow=2791)
+[2025-12-19 00:41:14] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-19 00:41:19] [MONITOR] conns=4006 (estab=4006, syn=0, tw=4188) | Level: current=5, target=2
+[2025-12-19 00:41:19] [STABLE] Connections below threshold (4006 < 21000), stable_count=1/6
+[2025-12-19 00:41:24] [MONITOR] conns=4006 (estab=4006, syn=0, tw=4366) | Level: current=5, target=2
+[2025-12-19 00:41:24] [STABLE] Connections below threshold (4006 < 21000), stable_count=2/6
+[2025-12-19 00:41:29] [MONITOR] conns=4006 (estab=4006, syn=0, tw=4898) | Level: current=5, target=2
+[2025-12-19 00:41:29] [STABLE] Connections below threshold (4006 < 21000), stable_count=3/6
+[2025-12-19 00:41:34] [MONITOR] conns=7 (estab=7, syn=0, tw=5238) | Level: current=5, target=1
+[2025-12-19 00:41:34] [STABLE] Connections below threshold (7 < 21000), stable_count=4/6
+[2025-12-19 00:41:39] [MONITOR] conns=10007 (estab=10007, syn=0, tw=4306) | Level: current=5, target=3
+[2025-12-19 00:41:39] [STABLE] Connections below threshold (10007 < 21000), stable_count=5/6
+[2025-12-19 00:41:45] [MONITOR] conns=10007 (estab=10007, syn=0, tw=4256) | Level: current=5, target=3
+[2025-12-19 00:41:45] [STABLE] Connections below threshold (10007 < 21000), stable_count=6/6
+[2025-12-19 00:41:45] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-19 00:41:45] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-19 00:41:45] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 00:41:45] [ALERT] Listen queue overflow detected! Scaling up immediately
+[2025-12-19 00:41:45] [TUNING] Applying Level 5 (listen_overflow=2791)
+[2025-12-19 00:41:45] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-19 00:41:51] [MONITOR] conns=10007 (estab=10007, syn=0, tw=3920) | Level: current=5, target=3
+[2025-12-19 00:41:51] [STABLE] Connections below threshold (10007 < 21000), stable_count=1/6
+[2025-12-19 00:41:56] [MONITOR] conns=10007 (estab=10007, syn=0, tw=3834) | Level: current=5, target=3
+[2025-12-19 00:41:56] [STABLE] Connections below threshold (10007 < 21000), stable_count=2/6
+[2025-12-19 00:42:01] [MONITOR] conns=10006 (estab=10006, syn=0, tw=3888) | Level: current=5, target=3
+[2025-12-19 00:42:01] [STABLE] Connections below threshold (10006 < 21000), stable_count=3/6
+[2025-12-19 00:42:06] [MONITOR] conns=10007 (estab=10007, syn=0, tw=3997) | Level: current=5, target=3
+[2025-12-19 00:42:06] [STABLE] Connections below threshold (10007 < 21000), stable_count=4/6
+[2025-12-19 00:42:11] [MONITOR] conns=7 (estab=7, syn=0, tw=4384) | Level: current=5, target=1
+[2025-12-19 00:42:11] [STABLE] Connections below threshold (7 < 21000), stable_count=5/6
+[2025-12-19 00:42:16] [MONITOR] conns=19999 (estab=19999, syn=0, tw=2886) | Level: current=5, target=4
+[2025-12-19 00:42:16] [STABLE] Connections below threshold (19999 < 21000), stable_count=6/6
+[2025-12-19 00:42:16] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-19 00:42:16] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-19 00:42:17] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 00:42:17] [ALERT] Listen queue overflow detected! Scaling up immediately
+[2025-12-19 00:42:17] [TUNING] Applying Level 5 (listen_overflow=2791)
+[2025-12-19 00:42:17] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-19 00:42:23] [MONITOR] conns=19999 (estab=19999, syn=0, tw=2584) | Level: current=5, target=4
+[2025-12-19 00:42:23] [STABLE] Connections below threshold (19999 < 21000), stable_count=1/6
+[2025-12-19 00:42:28] [MONITOR] conns=19999 (estab=19999, syn=0, tw=2482) | Level: current=5, target=4
+[2025-12-19 00:42:28] [STABLE] Connections below threshold (19999 < 21000), stable_count=2/6
+[2025-12-19 00:42:33] [MONITOR] conns=19999 (estab=19999, syn=0, tw=2511) | Level: current=5, target=4
+[2025-12-19 00:42:33] [STABLE] Connections below threshold (19999 < 21000), stable_count=3/6
+[2025-12-19 00:42:38] [MONITOR] conns=19999 (estab=19999, syn=0, tw=2538) | Level: current=5, target=4
+[2025-12-19 00:42:38] [STABLE] Connections below threshold (19999 < 21000), stable_count=4/6
+[2025-12-19 00:42:43] [MONITOR] conns=19999 (estab=19999, syn=0, tw=2716) | Level: current=5, target=4
+[2025-12-19 00:42:43] [STABLE] Connections below threshold (19999 < 21000), stable_count=5/6
+[2025-12-19 00:42:49] [MONITOR] conns=7 (estab=7, syn=0, tw=3402) | Level: current=5, target=1
+[2025-12-19 00:42:49] [STABLE] Connections below threshold (7 < 21000), stable_count=6/6
+[2025-12-19 00:42:49] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-19 00:42:49] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-19 00:42:49] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 00:42:49] [ALERT] Listen queue overflow detected! Scaling up immediately
+[2025-12-19 00:42:49] [TUNING] Applying Level 5 (listen_overflow=2791)
+[2025-12-19 00:42:49] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-19 00:42:54] [MONITOR] conns=30007 (estab=30007, syn=0, tw=1764) | Level: current=5, target=5
+[2025-12-19 00:43:00] [MONITOR] conns=30007 (estab=30007, syn=0, tw=1595) | Level: current=5, target=5
+[2025-12-19 00:43:05] [MONITOR] conns=30006 (estab=30006, syn=0, tw=1562) | Level: current=5, target=5
+[2025-12-19 00:43:10] [MONITOR] conns=30006 (estab=30006, syn=0, tw=1554) | Level: current=5, target=5
+[2025-12-19 00:43:16] [MONITOR] conns=30006 (estab=30006, syn=0, tw=1434) | Level: current=5, target=5
+[2025-12-19 00:43:21] [MONITOR] conns=6 (estab=6, syn=0, tw=2904) | Level: current=5, target=1
+[2025-12-19 00:43:21] [STABLE] Connections below threshold (6 < 21000), stable_count=1/6
+[2025-12-19 00:43:26] [MONITOR] conns=16006 (estab=16006, syn=0, tw=2169) | Level: current=5, target=4
+[2025-12-19 00:43:26] [STABLE] Connections below threshold (16006 < 21000), stable_count=2/6
+[2025-12-19 00:43:31] [MONITOR] conns=16005 (estab=16005, syn=0, tw=2174) | Level: current=5, target=4
+[2025-12-19 00:43:31] [STABLE] Connections below threshold (16005 < 21000), stable_count=3/6
+[2025-12-19 00:43:36] [MONITOR] conns=16006 (estab=16006, syn=0, tw=2118) | Level: current=5, target=4
+[2025-12-19 00:43:36] [STABLE] Connections below threshold (16006 < 21000), stable_count=4/6
+[2025-12-19 00:43:42] [MONITOR] conns=16006 (estab=16006, syn=0, tw=2165) | Level: current=5, target=4
+[2025-12-19 00:43:42] [STABLE] Connections below threshold (16006 < 21000), stable_count=5/6
+[2025-12-19 00:43:47] [MONITOR] conns=6 (estab=6, syn=0, tw=2236) | Level: current=5, target=1
+[2025-12-19 00:43:47] [STABLE] Connections below threshold (6 < 21000), stable_count=6/6
+[2025-12-19 00:43:47] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-19 00:43:47] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-19 00:43:47] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 00:43:47] [ALERT] Listen queue overflow detected! Scaling up immediately
+[2025-12-19 00:43:47] [TUNING] Applying Level 5 (listen_overflow=2791)
+[2025-12-19 00:43:47] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-19 00:43:52] [MONITOR] conns=6006 (estab=6006, syn=0, tw=1742) | Level: current=5, target=3
+[2025-12-19 00:43:52] [STABLE] Connections below threshold (6006 < 21000), stable_count=1/6
+[2025-12-19 00:43:57] [MONITOR] conns=6006 (estab=6006, syn=0, tw=1890) | Level: current=5, target=3
+[2025-12-19 00:43:57] [STABLE] Connections below threshold (6006 < 21000), stable_count=2/6
+[2025-12-19 00:44:03] [MONITOR] conns=6006 (estab=6006, syn=0, tw=2251) | Level: current=5, target=3
+[2025-12-19 00:44:03] [STABLE] Connections below threshold (6006 < 21000), stable_count=3/6
+[2025-12-19 00:44:08] [MONITOR] conns=6005 (estab=6005, syn=0, tw=2501) | Level: current=5, target=3
+[2025-12-19 00:44:08] [STABLE] Connections below threshold (6005 < 21000), stable_count=4/6
+[2025-12-19 00:44:13] [MONITOR] conns=6 (estab=6, syn=0, tw=3041) | Level: current=5, target=1
+[2025-12-19 00:44:13] [STABLE] Connections below threshold (6 < 21000), stable_count=5/6
+[2025-12-19 00:44:18] [MONITOR] conns=1005 (estab=1005, syn=0, tw=3026) | Level: current=5, target=2
+[2025-12-19 00:44:18] [STABLE] Connections below threshold (1005 < 21000), stable_count=6/6
+[2025-12-19 00:44:18] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-19 00:44:18] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-19 00:44:18] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 00:44:18] [ALERT] Listen queue overflow detected! Scaling up immediately
+[2025-12-19 00:44:18] [TUNING] Applying Level 5 (listen_overflow=2791)
+[2025-12-19 00:44:19] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-19 00:44:24] [MONITOR] conns=1006 (estab=1006, syn=0, tw=2637) | Level: current=5, target=2
+[2025-12-19 00:44:24] [STABLE] Connections below threshold (1006 < 21000), stable_count=1/6
+[2025-12-19 00:44:29] [MONITOR] conns=1006 (estab=1006, syn=0, tw=3123) | Level: current=5, target=2
+[2025-12-19 00:44:29] [STABLE] Connections below threshold (1006 < 21000), stable_count=2/6
+[2025-12-19 00:44:34] [MONITOR] conns=1006 (estab=1006, syn=0, tw=3526) | Level: current=5, target=2
+[2025-12-19 00:44:34] [STABLE] Connections below threshold (1006 < 21000), stable_count=3/6
+[2025-12-19 00:44:39] [MONITOR] conns=6 (estab=6, syn=0, tw=3835) | Level: current=5, target=1
+[2025-12-19 00:44:39] [STABLE] Connections below threshold (6 < 21000), stable_count=4/6
+[2025-12-19 00:44:44] [MONITOR] conns=6 (estab=6, syn=0, tw=3741) | Level: current=5, target=1
+[2025-12-19 00:44:44] [STABLE] Connections below threshold (6 < 21000), stable_count=5/6
+[2025-12-19 00:44:49] [MONITOR] conns=6 (estab=6, syn=0, tw=3597) | Level: current=5, target=1
+[2025-12-19 00:44:49] [STABLE] Connections below threshold (6 < 21000), stable_count=6/6
+[2025-12-19 00:44:49] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-19 00:44:49] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-19 00:44:49] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 00:44:49] [ALERT] Listen queue overflow detected! Scaling up immediately
+[2025-12-19 00:44:49] [TUNING] Applying Level 5 (listen_overflow=2791)
+[2025-12-19 00:44:50] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-19 00:44:55] [MONITOR] conns=6 (estab=6, syn=0, tw=3579) | Level: current=5, target=1
+[2025-12-19 00:44:55] [STABLE] Connections below threshold (6 < 21000), stable_count=1/6
+[2025-12-19 00:44:55] [INFO] Auto-tuner stopped
+[2025-12-19 01:02:33] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-19 01:02:33] [INFO] Starting at Level 1
+[2025-12-19 01:02:33] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-19 01:02:33] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-19 01:02:33] [INFO] Init counters: listen_overflows=0 listen_drops=0
+[2025-12-19 01:02:42] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-19 01:02:42] [INFO] Starting at Level 1
+[2025-12-19 01:02:42] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-19 01:02:42] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-19 01:02:42] [INFO] Init counters: listen_overflows=0 listen_drops=0
+[2025-12-19 01:02:42] [MONITOR] conns=0 (estab=0, syn=0, inuse=0, tw=0) | Level: current=1, target=1
+[2025-12-19 01:02:53] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-19 01:02:53] [INFO] Starting at Level 1
+[2025-12-19 01:02:53] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-19 01:02:53] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-19 01:02:53] [INFO] Init counters: listen_overflows=0 listen_drops=0
+[2025-12-19 01:02:53] [MONITOR] conns=0 (estab=0, syn=0, inuse=0, tw=0) | Level: current=1, target=1
+[2025-12-19 01:02:59] [MONITOR] conns=0 (estab=0, syn=0, inuse=0, tw=0) | Level: current=1, target=1
+[2025-12-19 01:03:04] [MONITOR] conns=0 (estab=0, syn=0, inuse=0, tw=0) | Level: current=1, target=1
+[2025-12-19 01:03:09] [MONITOR] conns=0 (estab=0, syn=0, inuse=0, tw=0) | Level: current=1, target=1
+[2025-12-19 01:03:15] [MONITOR] conns=0 (estab=0, syn=0, inuse=0, tw=0) | Level: current=1, target=1
+[2025-12-19 01:03:20] [MONITOR] conns=0 (estab=0, syn=0, inuse=0, tw=0) | Level: current=1, target=1
+[2025-12-19 01:03:26] [MONITOR] conns=0 (estab=0, syn=0, inuse=0, tw=0) | Level: current=1, target=1
+[2025-12-19 01:03:31] [MONITOR] conns=0 (estab=0, syn=0, inuse=0, tw=0) | Level: current=1, target=1
+[2025-12-19 01:03:36] [MONITOR] conns=0 (estab=0, syn=0, inuse=0, tw=0) | Level: current=1, target=1
+[2025-12-19 01:19:47] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-19 01:19:47] [INFO] Starting at Level 1
+[2025-12-19 01:19:47] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-19 01:19:47] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-19 01:19:47] [INFO] Init counters: listen_overflows=2791 listen_drops=2791
+[2025-12-19 01:19:47] [MONITOR] conns=17 (estab=17, syn=0, inuse=22, tw=0) | Level: current=1, target=1
+[2025-12-19 01:19:52] [MONITOR] conns=16 (estab=16, syn=0, inuse=21, tw=0) | Level: current=1, target=1
+[2025-12-19 01:19:58] [MONITOR] conns=1015 (estab=1015, syn=0, inuse=20, tw=119) | Level: current=1, target=2
+[2025-12-19 01:19:58] [SCALE_UP] Connections increased: 1015 requires Level 2
+[2025-12-19 01:19:58] [TUNING] Applying Level 2 (connections=1015)
+[2025-12-19 01:19:58] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-19 01:20:03] [MONITOR] conns=1016 (estab=1016, syn=0, inuse=21, tw=382) | Level: current=2, target=2
+[2025-12-19 01:20:08] [MONITOR] conns=1016 (estab=1016, syn=0, inuse=21, tw=818) | Level: current=2, target=2
+[2025-12-19 01:20:13] [MONITOR] conns=1014 (estab=1014, syn=0, inuse=21, tw=1466) | Level: current=2, target=2
+[2025-12-19 01:20:18] [MONITOR] conns=1016 (estab=1016, syn=0, inuse=21, tw=1987) | Level: current=2, target=2
+[2025-12-19 01:20:23] [MONITOR] conns=1015 (estab=1015, syn=0, inuse=21, tw=2565) | Level: current=2, target=2
+[2025-12-19 01:20:29] [MONITOR] conns=16 (estab=16, syn=0, inuse=21, tw=2851) | Level: current=2, target=1
+[2025-12-19 01:20:29] [STABLE] Below threshold (16 < 700), stable_count=1/6
+[2025-12-19 01:20:34] [MONITOR] conns=4016 (estab=4016, syn=0, inuse=21, tw=2551) | Level: current=2, target=2
+[2025-12-19 01:20:39] [MONITOR] conns=4016 (estab=4016, syn=0, inuse=20, tw=2748) | Level: current=2, target=2
+[2025-12-19 01:20:44] [MONITOR] conns=4015 (estab=4015, syn=0, inuse=20, tw=2971) | Level: current=2, target=2
+[2025-12-19 01:20:49] [MONITOR] conns=4016 (estab=4016, syn=0, inuse=20, tw=3275) | Level: current=2, target=2
+[2025-12-19 01:20:55] [MONITOR] conns=4016 (estab=4016, syn=0, inuse=20, tw=4063) | Level: current=2, target=2
+[2025-12-19 01:21:00] [MONITOR] conns=4016 (estab=4016, syn=0, inuse=20, tw=4208) | Level: current=2, target=2
+[2025-12-19 01:21:05] [MONITOR] conns=16 (estab=16, syn=0, inuse=20, tw=4058) | Level: current=2, target=1
+[2025-12-19 01:21:05] [STABLE] Below threshold (16 < 700), stable_count=1/6
+[2025-12-19 01:21:10] [MONITOR] conns=10015 (estab=10015, syn=0, inuse=19, tw=3316) | Level: current=2, target=3
+[2025-12-19 01:21:10] [SCALE_UP] Connections increased: 10015 requires Level 3
+[2025-12-19 01:21:10] [TUNING] Applying Level 3 (connections=10015)
+[2025-12-19 01:21:10] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2025-12-19 01:21:16] [MONITOR] conns=10015 (estab=10015, syn=0, inuse=19, tw=3306) | Level: current=3, target=3
+[2025-12-19 01:21:21] [MONITOR] conns=10015 (estab=10015, syn=0, inuse=19, tw=2934) | Level: current=3, target=3
+[2025-12-19 01:21:26] [MONITOR] conns=10015 (estab=10015, syn=0, inuse=19, tw=2734) | Level: current=3, target=3
+[2025-12-19 01:21:31] [MONITOR] conns=10016 (estab=10016, syn=0, inuse=20, tw=2810) | Level: current=3, target=3
+[2025-12-19 01:21:36] [MONITOR] conns=16 (estab=16, syn=0, inuse=20, tw=3055) | Level: current=3, target=1
+[2025-12-19 01:21:36] [STABLE] Below threshold (16 < 3500), stable_count=1/6
+[2025-12-19 01:21:42] [MONITOR] conns=20008 (estab=20008, syn=0, inuse=20, tw=1888) | Level: current=3, target=4
+[2025-12-19 01:21:42] [SCALE_UP] Connections increased: 20008 requires Level 4
+[2025-12-19 01:21:42] [TUNING] Applying Level 4 (connections=20008)
+[2025-12-19 01:21:42] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 01:21:47] [MONITOR] conns=20008 (estab=20008, syn=0, inuse=20, tw=1870) | Level: current=4, target=4
+[2025-12-19 01:21:52] [MONITOR] conns=20008 (estab=20008, syn=0, inuse=20, tw=1902) | Level: current=4, target=4
+[2025-12-19 01:21:58] [MONITOR] conns=20009 (estab=20009, syn=0, inuse=22, tw=1565) | Level: current=4, target=4
+[2025-12-19 01:22:03] [MONITOR] conns=20011 (estab=20011, syn=0, inuse=23, tw=1583) | Level: current=4, target=4
+[2025-12-19 01:22:08] [MONITOR] conns=20011 (estab=20011, syn=0, inuse=23, tw=1760) | Level: current=4, target=4
+[2025-12-19 01:22:13] [MONITOR] conns=19 (estab=19, syn=0, inuse=23, tw=1786) | Level: current=4, target=1
+[2025-12-19 01:22:13] [STABLE] Below threshold (19 < 10500), stable_count=1/6
+[2025-12-19 01:22:19] [MONITOR] conns=30018 (estab=30018, syn=0, inuse=22, tw=884) | Level: current=4, target=5
+[2025-12-19 01:22:19] [SCALE_UP] Connections increased: 30018 requires Level 5
+[2025-12-19 01:22:19] [TUNING] Applying Level 5 (connections=30018)
+[2025-12-19 01:22:19] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-19 01:22:24] [MONITOR] conns=30019 (estab=30019, syn=0, inuse=22, tw=920) | Level: current=5, target=5
+[2025-12-19 01:22:29] [MONITOR] conns=30019 (estab=30019, syn=0, inuse=22, tw=1010) | Level: current=5, target=5
+[2025-12-19 01:22:35] [MONITOR] conns=30018 (estab=30018, syn=0, inuse=22, tw=1079) | Level: current=5, target=5
+[2025-12-19 01:22:40] [MONITOR] conns=30018 (estab=30018, syn=0, inuse=22, tw=1246) | Level: current=5, target=5
+[2025-12-19 01:22:45] [MONITOR] conns=30015 (estab=30015, syn=0, inuse=22, tw=1425) | Level: current=5, target=5
+[2025-12-19 01:22:50] [MONITOR] conns=18 (estab=18, syn=0, inuse=22, tw=1448) | Level: current=5, target=1
+[2025-12-19 01:22:50] [STABLE] Below threshold (18 < 21000), stable_count=1/6
+[2025-12-19 01:22:56] [MONITOR] conns=16017 (estab=16017, syn=0, inuse=22, tw=996) | Level: current=5, target=4
+[2025-12-19 01:22:56] [STABLE] Below threshold (16017 < 21000), stable_count=2/6
+[2025-12-19 01:23:01] [MONITOR] conns=16018 (estab=16018, syn=0, inuse=21, tw=1053) | Level: current=5, target=4
+[2025-12-19 01:23:01] [STABLE] Below threshold (16018 < 21000), stable_count=3/6
+[2025-12-19 01:23:06] [MONITOR] conns=16017 (estab=16017, syn=0, inuse=21, tw=1174) | Level: current=5, target=4
+[2025-12-19 01:23:06] [STABLE] Below threshold (16017 < 21000), stable_count=4/6
+[2025-12-19 01:23:11] [MONITOR] conns=17 (estab=17, syn=0, inuse=21, tw=1289) | Level: current=5, target=1
+[2025-12-19 01:23:11] [STABLE] Below threshold (17 < 21000), stable_count=5/6
+[2025-12-19 01:23:17] [MONITOR] conns=6017 (estab=6017, syn=0, inuse=21, tw=1242) | Level: current=5, target=3
+[2025-12-19 01:23:17] [STABLE] Below threshold (6017 < 21000), stable_count=6/6
+[2025-12-19 01:23:17] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-19 01:23:17] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-19 01:23:17] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 01:23:22] [MONITOR] conns=6018 (estab=6018, syn=0, inuse=21, tw=1297) | Level: current=4, target=3
+[2025-12-19 01:23:22] [STABLE] Below threshold (6018 < 10500), stable_count=1/6
+[2025-12-19 01:23:27] [MONITOR] conns=6017 (estab=6017, syn=0, inuse=21, tw=1799) | Level: current=4, target=3
+[2025-12-19 01:23:27] [STABLE] Below threshold (6017 < 10500), stable_count=2/6
+[2025-12-19 01:23:32] [MONITOR] conns=6015 (estab=6015, syn=0, inuse=21, tw=2041) | Level: current=4, target=3
+[2025-12-19 01:23:32] [STABLE] Below threshold (6015 < 10500), stable_count=3/6
+[2025-12-19 01:23:37] [MONITOR] conns=18 (estab=18, syn=0, inuse=22, tw=2664) | Level: current=4, target=1
+[2025-12-19 01:23:37] [STABLE] Below threshold (18 < 10500), stable_count=4/6
+[2025-12-19 01:23:43] [MONITOR] conns=1018 (estab=1018, syn=0, inuse=22, tw=2610) | Level: current=4, target=2
+[2025-12-19 01:23:43] [STABLE] Below threshold (1018 < 10500), stable_count=5/6
+[2025-12-19 01:23:48] [MONITOR] conns=1018 (estab=1018, syn=0, inuse=22, tw=2945) | Level: current=4, target=2
+[2025-12-19 01:23:48] [STABLE] Below threshold (1018 < 10500), stable_count=6/6
+[2025-12-19 01:23:48] [SCALE_DOWN] Scaling down to Level 3
+[2025-12-19 01:23:48] [TUNING] Applying Level 3 (stable for 6 cycles)
+[2025-12-19 01:23:48] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2025-12-19 01:23:53] [MONITOR] conns=1018 (estab=1018, syn=0, inuse=22, tw=3374) | Level: current=3, target=2
+[2025-12-19 01:23:53] [STABLE] Below threshold (1018 < 3500), stable_count=1/6
+[2025-12-19 01:23:58] [MONITOR] conns=1018 (estab=1018, syn=0, inuse=22, tw=3803) | Level: current=3, target=2
+[2025-12-19 01:23:58] [STABLE] Below threshold (1018 < 3500), stable_count=2/6
+[2025-12-19 01:24:03] [MONITOR] conns=18 (estab=18, syn=0, inuse=22, tw=4192) | Level: current=3, target=1
+[2025-12-19 01:24:03] [STABLE] Below threshold (18 < 3500), stable_count=3/6
+[2025-12-19 01:24:08] [MONITOR] conns=18 (estab=18, syn=0, inuse=22, tw=4076) | Level: current=3, target=1
+[2025-12-19 01:24:08] [STABLE] Below threshold (18 < 3500), stable_count=4/6
+[2025-12-19 01:24:13] [MONITOR] conns=18 (estab=18, syn=0, inuse=22, tw=3785) | Level: current=3, target=1
+[2025-12-19 01:24:13] [STABLE] Below threshold (18 < 3500), stable_count=5/6
+[2025-12-19 01:24:18] [MONITOR] conns=18 (estab=18, syn=0, inuse=22, tw=3782) | Level: current=3, target=1
+[2025-12-19 01:24:18] [STABLE] Below threshold (18 < 3500), stable_count=6/6
+[2025-12-19 01:24:18] [SCALE_DOWN] Scaling down to Level 2
+[2025-12-19 01:24:18] [TUNING] Applying Level 2 (stable for 6 cycles)
+[2025-12-19 01:24:19] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-19 01:24:24] [MONITOR] conns=18 (estab=18, syn=0, inuse=22, tw=3710) | Level: current=2, target=1
+[2025-12-19 01:24:24] [STABLE] Below threshold (18 < 700), stable_count=1/6
+[2025-12-19 01:24:29] [MONITOR] conns=18 (estab=18, syn=0, inuse=22, tw=3294) | Level: current=2, target=1
+[2025-12-19 01:24:29] [STABLE] Below threshold (18 < 700), stable_count=2/6
+[2025-12-19 01:24:34] [MONITOR] conns=18 (estab=18, syn=0, inuse=22, tw=2604) | Level: current=2, target=1
+[2025-12-19 01:24:34] [STABLE] Below threshold (18 < 700), stable_count=3/6
+[2025-12-19 01:24:39] [MONITOR] conns=18 (estab=18, syn=0, inuse=22, tw=2016) | Level: current=2, target=1
+[2025-12-19 01:24:39] [STABLE] Below threshold (18 < 700), stable_count=4/6
+[2025-12-19 01:24:42] [INFO] Auto-tuner stopped
+[2025-12-19 01:54:43] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-19 01:54:43] [INFO] Starting at Level 1
+[2025-12-19 01:54:43] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-19 01:54:43] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-19 01:54:43] [INFO] Init counters: listen_overflows=2791 listen_drops=2791
+[2025-12-19 01:54:43] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=3309) | Level: current=1, target=1
+[2025-12-19 01:54:48] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=2678) | Level: current=1, target=1
+[2025-12-19 01:54:54] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=2240) | Level: current=1, target=1
+[2025-12-19 01:54:59] [MONITOR] conns=1005 (estab=1005, syn=0, inuse=10, tw=2268) | Level: current=1, target=2
+[2025-12-19 01:54:59] [SCALE_UP] Connections increased: 1005 requires Level 2
+[2025-12-19 01:54:59] [TUNING] Applying Level 2 (connections=1005)
+[2025-12-19 01:54:59] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-19 01:55:04] [MONITOR] conns=1004 (estab=1004, syn=0, inuse=10, tw=2294) | Level: current=2, target=2
+[2025-12-19 01:55:09] [MONITOR] conns=1005 (estab=1004, syn=1, inuse=10, tw=2409) | Level: current=2, target=2
+[2025-12-19 01:55:14] [MONITOR] conns=1004 (estab=1004, syn=0, inuse=10, tw=2690) | Level: current=2, target=2
+[2025-12-19 01:55:20] [MONITOR] conns=1005 (estab=1005, syn=0, inuse=10, tw=2686) | Level: current=2, target=2
+[2025-12-19 01:55:25] [MONITOR] conns=1002 (estab=1002, syn=0, inuse=10, tw=2785) | Level: current=2, target=2
+[2025-12-19 01:55:30] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=2966) | Level: current=2, target=1
+[2025-12-19 01:55:30] [STABLE] Below threshold (5 < 700), stable_count=1/6
+[2025-12-19 01:55:35] [MONITOR] conns=4004 (estab=4004, syn=0, inuse=10, tw=2948) | Level: current=2, target=2
+[2025-12-19 01:55:40] [MONITOR] conns=4005 (estab=4005, syn=0, inuse=10, tw=3088) | Level: current=2, target=2
+[2025-12-19 01:55:46] [MONITOR] conns=4005 (estab=4005, syn=0, inuse=10, tw=3239) | Level: current=2, target=2
+[2025-12-19 01:55:51] [MONITOR] conns=3998 (estab=3998, syn=0, inuse=10, tw=4085) | Level: current=2, target=2
+[2025-12-19 01:55:56] [MONITOR] conns=4002 (estab=4002, syn=0, inuse=10, tw=4746) | Level: current=2, target=2
+[2025-12-19 01:56:01] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=5681) | Level: current=2, target=1
+[2025-12-19 01:56:01] [STABLE] Below threshold (5 < 700), stable_count=1/6
+[2025-12-19 01:56:06] [MONITOR] conns=10005 (estab=10005, syn=0, inuse=10, tw=4363) | Level: current=2, target=3
+[2025-12-19 01:56:06] [SCALE_UP] Connections increased: 10005 requires Level 3
+[2025-12-19 01:56:06] [TUNING] Applying Level 3 (connections=10005)
+[2025-12-19 01:56:06] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2025-12-19 01:56:12] [MONITOR] conns=10003 (estab=10003, syn=0, inuse=10, tw=4225) | Level: current=3, target=3
+[2025-12-19 01:56:17] [MONITOR] conns=10005 (estab=10005, syn=0, inuse=10, tw=3988) | Level: current=3, target=3
+[2025-12-19 01:56:22] [MONITOR] conns=10003 (estab=10003, syn=0, inuse=10, tw=3473) | Level: current=3, target=3
+[2025-12-19 01:56:28] [MONITOR] conns=10005 (estab=10005, syn=0, inuse=10, tw=3283) | Level: current=3, target=3
+[2025-12-19 01:56:33] [MONITOR] conns=10005 (estab=10005, syn=0, inuse=10, tw=3442) | Level: current=3, target=3
+[2025-12-19 01:56:38] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=3707) | Level: current=3, target=1
+[2025-12-19 01:56:38] [STABLE] Below threshold (5 < 3500), stable_count=1/6
+[2025-12-19 01:56:44] [MONITOR] conns=19998 (estab=19998, syn=0, inuse=10, tw=2597) | Level: current=3, target=4
+[2025-12-19 01:56:44] [SCALE_UP] Connections increased: 19998 requires Level 4
+[2025-12-19 01:56:44] [TUNING] Applying Level 4 (connections=19998)
+[2025-12-19 01:56:44] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 01:56:49] [MONITOR] conns=19997 (estab=19997, syn=0, inuse=10, tw=2519) | Level: current=4, target=4
+[2025-12-19 01:56:54] [MONITOR] conns=19997 (estab=19997, syn=0, inuse=10, tw=2221) | Level: current=4, target=4
+[2025-12-19 01:57:00] [MONITOR] conns=19995 (estab=19995, syn=0, inuse=10, tw=1532) | Level: current=4, target=4
+[2025-12-19 01:57:05] [MONITOR] conns=19996 (estab=19996, syn=0, inuse=10, tw=1056) | Level: current=4, target=4
+[2025-12-19 01:57:11] [MONITOR] conns=19991 (estab=19991, syn=0, inuse=10, tw=1288) | Level: current=4, target=4
+[2025-12-19 01:57:16] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=4037) | Level: current=4, target=1
+[2025-12-19 01:57:16] [STABLE] Below threshold (5 < 10500), stable_count=1/6
+[2025-12-19 01:57:21] [MONITOR] conns=30005 (estab=30005, syn=0, inuse=10, tw=2099) | Level: current=4, target=5
+[2025-12-19 01:57:21] [SCALE_UP] Connections increased: 30005 requires Level 5
+[2025-12-19 01:57:21] [TUNING] Applying Level 5 (connections=30005)
+[2025-12-19 01:57:21] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-19 01:57:27] [MONITOR] conns=30005 (estab=30005, syn=0, inuse=10, tw=2103) | Level: current=5, target=5
+[2025-12-19 01:57:32] [MONITOR] conns=30005 (estab=30005, syn=0, inuse=10, tw=2070) | Level: current=5, target=5
+[2025-12-19 01:57:37] [MONITOR] conns=30005 (estab=30005, syn=0, inuse=10, tw=1973) | Level: current=5, target=5
+[2025-12-19 01:57:43] [MONITOR] conns=30004 (estab=30004, syn=0, inuse=10, tw=2096) | Level: current=5, target=5
+[2025-12-19 01:57:48] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=3108) | Level: current=5, target=1
+[2025-12-19 01:57:48] [STABLE] Below threshold (5 < 21000), stable_count=1/6
+[2025-12-19 01:57:53] [MONITOR] conns=16005 (estab=16005, syn=0, inuse=10, tw=2331) | Level: current=5, target=4
+[2025-12-19 01:57:53] [STABLE] Below threshold (16005 < 21000), stable_count=2/6
+[2025-12-19 01:57:59] [MONITOR] conns=16005 (estab=16005, syn=0, inuse=10, tw=2346) | Level: current=5, target=4
+[2025-12-19 01:57:59] [STABLE] Below threshold (16005 < 21000), stable_count=3/6
+[2025-12-19 01:58:04] [MONITOR] conns=16005 (estab=16005, syn=0, inuse=10, tw=2409) | Level: current=5, target=4
+[2025-12-19 01:58:04] [STABLE] Below threshold (16005 < 21000), stable_count=4/6
+[2025-12-19 01:58:09] [MONITOR] conns=16005 (estab=16005, syn=0, inuse=10, tw=2429) | Level: current=5, target=4
+[2025-12-19 01:58:09] [STABLE] Below threshold (16005 < 21000), stable_count=5/6
+[2025-12-19 01:58:14] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=1948) | Level: current=5, target=1
+[2025-12-19 01:58:14] [STABLE] Below threshold (5 < 21000), stable_count=6/6
+[2025-12-19 01:58:14] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-19 01:58:14] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-19 01:58:14] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 01:58:20] [MONITOR] conns=6005 (estab=6005, syn=0, inuse=10, tw=1697) | Level: current=4, target=3
+[2025-12-19 01:58:20] [STABLE] Below threshold (6005 < 10500), stable_count=1/6
+[2025-12-19 01:58:25] [MONITOR] conns=6004 (estab=6004, syn=0, inuse=10, tw=2032) | Level: current=4, target=3
+[2025-12-19 01:58:25] [STABLE] Below threshold (6004 < 10500), stable_count=2/6
+[2025-12-19 01:58:30] [MONITOR] conns=6004 (estab=6004, syn=0, inuse=10, tw=2463) | Level: current=4, target=3
+[2025-12-19 01:58:30] [STABLE] Below threshold (6004 < 10500), stable_count=3/6
+[2025-12-19 01:58:35] [MONITOR] conns=6004 (estab=6004, syn=0, inuse=10, tw=2784) | Level: current=4, target=3
+[2025-12-19 01:58:35] [STABLE] Below threshold (6004 < 10500), stable_count=4/6
+[2025-12-19 01:58:41] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=3436) | Level: current=4, target=1
+[2025-12-19 01:58:41] [STABLE] Below threshold (5 < 10500), stable_count=5/6
+[2025-12-19 01:58:46] [MONITOR] conns=1005 (estab=1005, syn=0, inuse=10, tw=3508) | Level: current=4, target=2
+[2025-12-19 01:58:46] [STABLE] Below threshold (1005 < 10500), stable_count=6/6
+[2025-12-19 01:58:46] [SCALE_DOWN] Scaling down to Level 3
+[2025-12-19 01:58:46] [TUNING] Applying Level 3 (stable for 6 cycles)
+[2025-12-19 01:58:46] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2025-12-19 01:58:51] [MONITOR] conns=1004 (estab=1004, syn=0, inuse=10, tw=3417) | Level: current=3, target=2
+[2025-12-19 01:58:51] [STABLE] Below threshold (1004 < 3500), stable_count=1/6
+[2025-12-19 01:58:56] [MONITOR] conns=1004 (estab=1004, syn=0, inuse=10, tw=3780) | Level: current=3, target=2
+[2025-12-19 01:58:56] [STABLE] Below threshold (1004 < 3500), stable_count=2/6
+[2025-12-19 01:59:01] [MONITOR] conns=1003 (estab=1003, syn=0, inuse=10, tw=4259) | Level: current=3, target=2
+[2025-12-19 01:59:01] [STABLE] Below threshold (1003 < 3500), stable_count=3/6
+[2025-12-19 01:59:06] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=4443) | Level: current=3, target=1
+[2025-12-19 01:59:06] [STABLE] Below threshold (5 < 3500), stable_count=4/6
+[2025-12-19 01:59:11] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=4389) | Level: current=3, target=1
+[2025-12-19 01:59:11] [STABLE] Below threshold (5 < 3500), stable_count=5/6
+[2025-12-19 01:59:17] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=3883) | Level: current=3, target=1
+[2025-12-19 01:59:17] [STABLE] Below threshold (5 < 3500), stable_count=6/6
+[2025-12-19 01:59:17] [SCALE_DOWN] Scaling down to Level 2
+[2025-12-19 01:59:17] [TUNING] Applying Level 2 (stable for 6 cycles)
+[2025-12-19 01:59:17] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-19 01:59:22] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=3881) | Level: current=2, target=1
+[2025-12-19 01:59:22] [STABLE] Below threshold (5 < 700), stable_count=1/6
+[2025-12-19 01:59:27] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=3427) | Level: current=2, target=1
+[2025-12-19 01:59:27] [STABLE] Below threshold (5 < 700), stable_count=2/6
+[2025-12-19 01:59:32] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=3105) | Level: current=2, target=1
+[2025-12-19 01:59:32] [STABLE] Below threshold (5 < 700), stable_count=3/6
+[2025-12-19 01:59:37] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=2881) | Level: current=2, target=1
+[2025-12-19 01:59:37] [STABLE] Below threshold (5 < 700), stable_count=4/6
+[2025-12-19 01:59:42] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=2197) | Level: current=2, target=1
+[2025-12-19 01:59:42] [STABLE] Below threshold (5 < 700), stable_count=5/6
+[2025-12-19 01:59:47] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=1861) | Level: current=2, target=1
+[2025-12-19 01:59:47] [STABLE] Below threshold (5 < 700), stable_count=6/6
+[2025-12-19 01:59:47] [SCALE_DOWN] Scaling down to Level 1
+[2025-12-19 01:59:47] [TUNING] Applying Level 1 (stable for 6 cycles)
+[2025-12-19 01:59:47] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-19 01:59:53] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=1376) | Level: current=1, target=1
+[2025-12-19 01:59:58] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=1012) | Level: current=1, target=1
+[2025-12-19 02:00:03] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=476) | Level: current=1, target=1
+[2025-12-19 02:00:08] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=0) | Level: current=1, target=1
+[2025-12-19 02:00:13] [MONITOR] conns=5 (estab=5, syn=0, inuse=10, tw=0) | Level: current=1, target=1
+[2025-12-19 02:00:14] [INFO] Auto-tuner stopped
+[2025-12-19 17:15:35] [INFO] === High Connection Auto-Tuner Started ===
+[2025-12-19 17:15:35] [INFO] Starting at Level 1
+[2025-12-19 17:15:35] [TUNING] Applying Level 1 (initial baseline)
+[2025-12-19 17:15:35] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-19 17:15:35] [INFO] Init counters: listen_overflows=0 listen_drops=0
+[2025-12-19 17:15:35] [MONITOR] conns=31 (estab=31, syn=0, inuse=35, tw=0) | Level: current=1, target=1
+[2025-12-19 17:15:40] [MONITOR] conns=1033 (estab=1031, syn=2, inuse=35, tw=251) | Level: current=1, target=2
+[2025-12-19 17:15:40] [SCALE_UP] Connections increased: 1033 requires Level 2
+[2025-12-19 17:15:40] [TUNING] Applying Level 2 (connections=1033)
+[2025-12-19 17:15:40] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-19 17:15:45] [MONITOR] conns=1031 (estab=1031, syn=0, inuse=35, tw=757) | Level: current=2, target=2
+[2025-12-19 17:15:50] [MONITOR] conns=1031 (estab=1031, syn=0, inuse=35, tw=1254) | Level: current=2, target=2
+[2025-12-19 17:15:56] [MONITOR] conns=1031 (estab=1031, syn=0, inuse=35, tw=1837) | Level: current=2, target=2
+[2025-12-19 17:16:01] [MONITOR] conns=1027 (estab=1027, syn=0, inuse=30, tw=2364) | Level: current=2, target=2
+[2025-12-19 17:16:06] [MONITOR] conns=1028 (estab=1028, syn=0, inuse=32, tw=2892) | Level: current=2, target=2
+[2025-12-19 17:16:11] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=3050) | Level: current=2, target=1
+[2025-12-19 17:16:11] [STABLE] Below threshold (27 < 700), stable_count=1/6
+[2025-12-19 17:16:16] [MONITOR] conns=4027 (estab=4027, syn=0, inuse=31, tw=3071) | Level: current=2, target=2
+[2025-12-19 17:16:21] [MONITOR] conns=4027 (estab=4027, syn=0, inuse=31, tw=3376) | Level: current=2, target=2
+[2025-12-19 17:16:27] [MONITOR] conns=4026 (estab=4026, syn=0, inuse=30, tw=3735) | Level: current=2, target=2
+[2025-12-19 17:16:32] [MONITOR] conns=4028 (estab=4028, syn=0, inuse=30, tw=4266) | Level: current=2, target=2
+[2025-12-19 17:16:37] [MONITOR] conns=4026 (estab=4026, syn=0, inuse=33, tw=4625) | Level: current=2, target=2
+[2025-12-19 17:16:42] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=4984) | Level: current=2, target=1
+[2025-12-19 17:16:42] [STABLE] Below threshold (28 < 700), stable_count=1/6
+[2025-12-19 17:16:47] [MONITOR] conns=10028 (estab=10028, syn=0, inuse=32, tw=3854) | Level: current=2, target=3
+[2025-12-19 17:16:47] [SCALE_UP] Connections increased: 10028 requires Level 3
+[2025-12-19 17:16:47] [TUNING] Applying Level 3 (connections=10028)
+[2025-12-19 17:16:47] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2025-12-19 17:16:53] [MONITOR] conns=10029 (estab=10029, syn=0, inuse=32, tw=3375) | Level: current=3, target=3
+[2025-12-19 17:16:58] [MONITOR] conns=10029 (estab=10029, syn=0, inuse=32, tw=3362) | Level: current=3, target=3
+[2025-12-19 17:17:03] [MONITOR] conns=10027 (estab=10027, syn=0, inuse=32, tw=3362) | Level: current=3, target=3
+[2025-12-19 17:17:08] [MONITOR] conns=10027 (estab=10027, syn=0, inuse=31, tw=3144) | Level: current=3, target=3
+[2025-12-19 17:17:14] [MONITOR] conns=10029 (estab=10029, syn=0, inuse=32, tw=3476) | Level: current=3, target=3
+[2025-12-19 17:17:19] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=3668) | Level: current=3, target=1
+[2025-12-19 17:17:19] [STABLE] Below threshold (28 < 3500), stable_count=1/6
+[2025-12-19 17:17:24] [MONITOR] conns=20020 (estab=20020, syn=0, inuse=32, tw=2196) | Level: current=3, target=4
+[2025-12-19 17:17:24] [SCALE_UP] Connections increased: 20020 requires Level 4
+[2025-12-19 17:17:24] [TUNING] Applying Level 4 (connections=20020)
+[2025-12-19 17:17:24] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 17:17:29] [MONITOR] conns=20020 (estab=20020, syn=0, inuse=32, tw=1954) | Level: current=4, target=4
+[2025-12-19 17:17:35] [MONITOR] conns=20020 (estab=20020, syn=0, inuse=32, tw=1903) | Level: current=4, target=4
+[2025-12-19 17:17:40] [MONITOR] conns=20021 (estab=20021, syn=0, inuse=33, tw=1960) | Level: current=4, target=4
+[2025-12-19 17:17:45] [MONITOR] conns=20021 (estab=20021, syn=0, inuse=33, tw=1998) | Level: current=4, target=4
+[2025-12-19 17:17:50] [MONITOR] conns=20019 (estab=20019, syn=0, inuse=32, tw=2181) | Level: current=4, target=4
+[2025-12-19 17:17:56] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=2128) | Level: current=4, target=1
+[2025-12-19 17:17:56] [STABLE] Below threshold (27 < 10500), stable_count=1/6
+[2025-12-19 17:18:01] [MONITOR] conns=30027 (estab=30027, syn=0, inuse=31, tw=1080) | Level: current=4, target=5
+[2025-12-19 17:18:01] [SCALE_UP] Connections increased: 30027 requires Level 5
+[2025-12-19 17:18:01] [TUNING] Applying Level 5 (connections=30027)
+[2025-12-19 17:18:01] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15
+[2025-12-19 17:18:06] [MONITOR] conns=30027 (estab=30027, syn=0, inuse=31, tw=979) | Level: current=5, target=5
+[2025-12-19 17:18:12] [MONITOR] conns=30027 (estab=30027, syn=0, inuse=31, tw=1017) | Level: current=5, target=5
+[2025-12-19 17:18:17] [MONITOR] conns=30027 (estab=30027, syn=0, inuse=31, tw=1047) | Level: current=5, target=5
+[2025-12-19 17:18:23] [MONITOR] conns=30026 (estab=30026, syn=0, inuse=31, tw=1093) | Level: current=5, target=5
+[2025-12-19 17:18:28] [MONITOR] conns=26633 (estab=26633, syn=0, inuse=31, tw=1355) | Level: current=5, target=4
+[2025-12-19 17:18:33] [MONITOR] conns=29 (estab=29, syn=0, inuse=31, tw=1321) | Level: current=5, target=1
+[2025-12-19 17:18:33] [STABLE] Below threshold (29 < 21000), stable_count=1/6
+[2025-12-19 17:18:38] [MONITOR] conns=16027 (estab=16027, syn=0, inuse=31, tw=968) | Level: current=5, target=4
+[2025-12-19 17:18:38] [STABLE] Below threshold (16027 < 21000), stable_count=2/6
+[2025-12-19 17:18:43] [MONITOR] conns=16027 (estab=16027, syn=0, inuse=31, tw=974) | Level: current=5, target=4
+[2025-12-19 17:18:43] [STABLE] Below threshold (16027 < 21000), stable_count=3/6
+[2025-12-19 17:18:49] [MONITOR] conns=16027 (estab=16027, syn=0, inuse=31, tw=1032) | Level: current=5, target=4
+[2025-12-19 17:18:49] [STABLE] Below threshold (16027 < 21000), stable_count=4/6
+[2025-12-19 17:18:54] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=1088) | Level: current=5, target=1
+[2025-12-19 17:18:54] [STABLE] Below threshold (27 < 21000), stable_count=5/6
+[2025-12-19 17:18:59] [MONITOR] conns=6026 (estab=6026, syn=0, inuse=30, tw=920) | Level: current=5, target=3
+[2025-12-19 17:18:59] [STABLE] Below threshold (6026 < 21000), stable_count=6/6
+[2025-12-19 17:18:59] [SCALE_DOWN] Scaling down to Level 4
+[2025-12-19 17:18:59] [TUNING] Applying Level 4 (stable for 6 cycles)
+[2025-12-19 17:18:59] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2025-12-19 17:19:04] [MONITOR] conns=6026 (estab=6026, syn=0, inuse=30, tw=986) | Level: current=4, target=3
+[2025-12-19 17:19:04] [STABLE] Below threshold (6026 < 10500), stable_count=1/6
+[2025-12-19 17:19:09] [MONITOR] conns=6024 (estab=6024, syn=0, inuse=30, tw=1430) | Level: current=4, target=3
+[2025-12-19 17:19:09] [STABLE] Below threshold (6024 < 10500), stable_count=2/6
+[2025-12-19 17:19:15] [MONITOR] conns=6026 (estab=6026, syn=0, inuse=30, tw=1826) | Level: current=4, target=3
+[2025-12-19 17:19:15] [STABLE] Below threshold (6026 < 10500), stable_count=3/6
+[2025-12-19 17:19:20] [MONITOR] conns=26 (estab=26, syn=0, inuse=30, tw=2245) | Level: current=4, target=1
+[2025-12-19 17:19:20] [STABLE] Below threshold (26 < 10500), stable_count=4/6
+[2025-12-19 17:19:25] [MONITOR] conns=1029 (estab=1029, syn=0, inuse=34, tw=2289) | Level: current=4, target=2
+[2025-12-19 17:19:25] [STABLE] Below threshold (1029 < 10500), stable_count=5/6
+[2025-12-19 17:19:30] [MONITOR] conns=1031 (estab=1031, syn=0, inuse=35, tw=2529) | Level: current=4, target=2
+[2025-12-19 17:19:30] [STABLE] Below threshold (1031 < 10500), stable_count=6/6
+[2025-12-19 17:19:30] [SCALE_DOWN] Scaling down to Level 3
+[2025-12-19 17:19:30] [TUNING] Applying Level 3 (stable for 6 cycles)
+[2025-12-19 17:19:30] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2025-12-19 17:19:35] [MONITOR] conns=1031 (estab=1031, syn=0, inuse=35, tw=2915) | Level: current=3, target=2
+[2025-12-19 17:19:35] [STABLE] Below threshold (1031 < 3500), stable_count=1/6
+[2025-12-19 17:19:40] [MONITOR] conns=1031 (estab=1031, syn=0, inuse=35, tw=3219) | Level: current=3, target=2
+[2025-12-19 17:19:40] [STABLE] Below threshold (1031 < 3500), stable_count=2/6
+[2025-12-19 17:19:46] [MONITOR] conns=32 (estab=32, syn=0, inuse=36, tw=3431) | Level: current=3, target=1
+[2025-12-19 17:19:46] [STABLE] Below threshold (32 < 3500), stable_count=3/6
+[2025-12-19 17:19:51] [MONITOR] conns=32 (estab=32, syn=0, inuse=36, tw=3305) | Level: current=3, target=1
+[2025-12-19 17:19:51] [STABLE] Below threshold (32 < 3500), stable_count=4/6
+[2025-12-19 17:19:56] [MONITOR] conns=35 (estab=35, syn=0, inuse=40, tw=3216) | Level: current=3, target=1
+[2025-12-19 17:19:56] [STABLE] Below threshold (35 < 3500), stable_count=5/6
+[2025-12-19 17:20:01] [MONITOR] conns=35 (estab=35, syn=0, inuse=39, tw=3207) | Level: current=3, target=1
+[2025-12-19 17:20:01] [STABLE] Below threshold (35 < 3500), stable_count=6/6
+[2025-12-19 17:20:01] [SCALE_DOWN] Scaling down to Level 2
+[2025-12-19 17:20:01] [TUNING] Applying Level 2 (stable for 6 cycles)
+[2025-12-19 17:20:01] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2025-12-19 17:20:06] [MONITOR] conns=34 (estab=34, syn=0, inuse=38, tw=3147) | Level: current=2, target=1
+[2025-12-19 17:20:06] [STABLE] Below threshold (34 < 700), stable_count=1/6
+[2025-12-19 17:20:11] [MONITOR] conns=34 (estab=34, syn=0, inuse=38, tw=2837) | Level: current=2, target=1
+[2025-12-19 17:20:11] [STABLE] Below threshold (34 < 700), stable_count=2/6
+[2025-12-19 17:20:16] [MONITOR] conns=34 (estab=34, syn=0, inuse=38, tw=2141) | Level: current=2, target=1
+[2025-12-19 17:20:16] [STABLE] Below threshold (34 < 700), stable_count=3/6
+[2025-12-19 17:20:22] [MONITOR] conns=33 (estab=33, syn=0, inuse=37, tw=1763) | Level: current=2, target=1
+[2025-12-19 17:20:22] [STABLE] Below threshold (33 < 700), stable_count=4/6
+[2025-12-19 17:20:27] [MONITOR] conns=30 (estab=30, syn=0, inuse=34, tw=1710) | Level: current=2, target=1
+[2025-12-19 17:20:27] [STABLE] Below threshold (30 < 700), stable_count=5/6
+[2025-12-19 17:20:32] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=1400) | Level: current=2, target=1
+[2025-12-19 17:20:32] [STABLE] Below threshold (27 < 700), stable_count=6/6
+[2025-12-19 17:20:32] [SCALE_DOWN] Scaling down to Level 1
+[2025-12-19 17:20:32] [TUNING] Applying Level 1 (stable for 6 cycles)
+[2025-12-19 17:20:32] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2025-12-19 17:20:37] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=642) | Level: current=1, target=1
+[2025-12-19 17:20:42] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=303) | Level: current=1, target=1
+[2025-12-19 17:20:47] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=3) | Level: current=1, target=1
+[2025-12-19 17:20:52] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=3) | Level: current=1, target=1
+[2025-12-19 17:20:58] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=3) | Level: current=1, target=1
+[2025-12-19 17:21:03] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=3) | Level: current=1, target=1
+[2025-12-19 17:21:08] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=2) | Level: current=1, target=1
+[2025-12-19 17:21:13] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=2) | Level: current=1, target=1
+[2025-12-19 17:21:18] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=2) | Level: current=1, target=1
+[2025-12-19 17:21:23] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2025-12-19 17:21:28] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=1) | Level: current=1, target=1
+[2025-12-19 17:21:33] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2025-12-19 17:21:39] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2025-12-19 17:21:44] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2025-12-19 17:21:49] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2025-12-19 17:21:54] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2025-12-19 17:21:59] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2025-12-19 17:22:04] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2025-12-19 17:22:09] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2025-12-19 17:22:15] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2025-12-19 17:22:20] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2025-12-19 17:22:25] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2025-12-19 17:22:27] [INFO] Auto-tuner stopped

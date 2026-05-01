@@ -1,0 +1,77 @@
+version: '3.8'
+
+services:
+  database:
+    image: thesis-postgres
+    container_name: baseline_database
+    environment:
+      POSTGRES_PASSWORD: testpassword
+      PGDATA: /var/lib/postgresql/data
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    networks:
+      - thesis-net
+    # ════════════════════════════════════
+    # NO OPTIMIZATION
+    # NO PRIORITY
+    # NO THROTTLE
+    # ════════════════════════════════════
+
+  # 5 BACKUP CONTAINERS - FULL SPEED
+  backup1:
+    image: thesis-backup
+    container_name: baseline_backup1
+    tmpfs:
+      - /data:size=4G       # RAM disk - fast!
+    networks:
+      - thesis-net
+
+  backup2:
+    image: thesis-backup
+    container_name: baseline_backup2
+    tmpfs:
+      - /data:size=4G
+    networks:
+      - thesis-net
+
+  backup3:
+    image: thesis-backup
+    container_name: baseline_backup3
+    tmpfs:
+      - /data:size=4G
+    networks:
+      - thesis-net
+
+  backup4:
+    image: thesis-backup
+    container_name: baseline_backup4
+    tmpfs:
+      - /data:size=4G
+    networks:
+      - thesis-net
+
+  backup5:
+    image: thesis-backup
+    container_name: baseline_backup5
+    tmpfs:
+      - /data:size=4G
+    networks:
+      - thesis-net
+
+  web:
+    image: thesis-web
+    container_name: baseline_web
+    ports:
+      - "8080:80"
+    tmpfs:
+      - /usr/share/nginx/html:size=500M
+    networks:
+      - thesis-net
+
+volumes:
+  db_data:
+    driver: local
+
+networks:
+  thesis-net:
+    driver: bridge
