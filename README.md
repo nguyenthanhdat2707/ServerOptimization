@@ -79,12 +79,64 @@ This repository contains scripts for benchmarking and optimizing infrastructure 
    ./scripts/simulate-load.sh
    ```
 
-## Key Features
+## Tuned Metrics and Parameters
 
-- **Automated Benchmarking:** PostgreSQL pgbench with Docker containers
-- **Real-time Monitoring:** System IO, VM stats, Docker metrics
-- **Network Auto-tuning:** Adaptive parameter adjustment based on load
-- **Comprehensive Logging:** JSON/CSV results and system logs
+This project observes infrastructure performance metrics and applies tuning actions based on predefined thresholds.
+
+### Docker and PostgreSQL Benchmarking
+
+In `docker-kichban3`, the main goal is to compare baseline and optimized Docker-based PostgreSQL environments.
+
+Monitored metrics include:
+
+- PostgreSQL benchmark throughput, especially transactions per second (TPS)
+- Query and transaction latency during benchmark execution
+- CPU usage during database workload
+- Memory usage of the host and Docker containers
+- Disk IO activity, including read/write behavior
+- Docker container resource usage
+- System load and VM statistics during experiments
+
+These metrics are used to evaluate whether an optimized configuration performs better than the baseline configuration.
+
+### Network Tuning for High Throughput
+
+In `network-kichban1`, the tuning logic focuses on network performance under high-throughput workloads.
+
+Monitored indicators include:
+
+- Network throughput
+- TCP retransmissions
+- Packet drops
+- Interface-level errors
+- Network receive/transmit behavior
+- System response under generated traffic load
+
+The auto-tuner uses these metrics to decide whether the system requires network parameter adjustments.
+
+### Network Tuning for High Connection Count
+
+In `network-kichban2`, the tuning logic focuses on workloads with a high number of concurrent connections.
+
+Monitored indicators include:
+
+- Number of active connections
+- Connection growth under load
+- TCP connection states
+- Connection handling pressure
+- Possible connection queue or backlog pressure
+- System behavior when many clients connect at the same time
+
+This scenario is useful for testing systems that need to handle many simultaneous network connections.
+
+### Threshold-based Tuning
+
+Both network scenarios use threshold configuration files located in:
+
+```text
+network-kichban1/configs/thresholds.conf
+network-kichban2/configs/thresholds.conf
+```
 
 ## Results
 
