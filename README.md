@@ -4,17 +4,25 @@ An automated telemetry-driven performance auto-tuner and empirical benchmarking 
 
 ---
 
-## Scope and Environment Disclaimer
+## Testbed Hardware and Environment
 
-This project is an experimental prototype conducted within a local testing environment (personal PC and local homelab setup) as part of an academic research project. 
+All benchmarks, threshold experiments, and performance numbers documented in this project were tested locally on the following personal machine:
+
+- Hardware Model: ASUS ExpertBook BM1403CDA
+- Processor (CPU): AMD Ryzen 5 7535HS (6 Cores, 12 Threads)
+- Memory (RAM): 16 GB
+- Environment: Local Linux testbed and personal homelab setup
+
+### Scope and Context
+This project is an experimental prototype designed to test automated kernel tuning logic on local hardware. 
 
 Important considerations:
-- The benchmarks, thresholds, and performance gains documented below reflect local testbed conditions and synthetic workloads.
-- This setup is not designed for production or multi-tenant environments out of the box. Production deployment would require additional hardening, such as kernel memory ceiling enforcement, cgroup/namespace isolation, distributed telemetry, and advanced fault-tolerance mechanisms that are intentionally out of scope for this local research lab.
+- The observed throughput increases and connection concurrency numbers reflect local loopback and synthetic network workloads (iperf3, wrk, pgbench) under controlled local conditions.
+- This setup is not intended as an out-of-the-box production solution. Real-world enterprise environments require multi-node networking considerations, cgroup/namespace memory isolation, distributed telemetry, and production safety guardrails that are outside the scope of this local experiment.
 
 ---
 
-## Key Benchmark & Experimental Results (Local Lab)
+## Benchmark & Experimental Results (Local Lab)
 
 | Workload / Metric | Baseline (Default Kernel) | Auto-Tuned (Optimized) | Observed Improvement |
 | :--- | :--- | :--- | :--- |
@@ -103,7 +111,7 @@ To prevent rapid parameter flapping during oscillating traffic:
 ## Usage
 
 ### Prerequisites
-- Linux OS (tested on local Fedora installation)
+- Linux OS
 - Root / sudo access for sysctl tuning
 - Tools: `iperf3`, `sysstat`, `wrk`, `docker`, `docker-compose`, `python3`
 
@@ -125,10 +133,5 @@ watch -n 1 'ss -s'
 
 ---
 
-## Academic Context
-This research was conducted as part of Major Project: Optimize Server Performance on Linux, Faculty of Computer and Electronic Engineering, Vietnam - Korea University of Information and Communication Technology (VKU).
-- Author: Nguyen Thanh Dat (23NS016)
-- Instructor: Dr. Dang Quang Hien
-
 ## License
-Academic and educational research use.
+MIT License
