@@ -19,6 +19,15 @@ cleanup() {
     echo "[*] Done!"
 }
 
+check_dependencies() {
+    if ! command -v iperf3 >/dev/null 2>&1; then
+        echo "ERROR: iperf3 not found. Install iperf3 to run load simulation."
+        exit 1
+    fi
+}
+
+check_dependencies
+
 trap cleanup EXIT
 
 # --- Step 1: Reset về baseline ---

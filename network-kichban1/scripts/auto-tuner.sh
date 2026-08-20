@@ -117,7 +117,7 @@ get_json_value() {
 check_and_tune() {
     # --- Lấy metrics hiện tại từ monitor.sh ---
     local metrics
-    metrics=$("$MONITOR_SCRIPT")
+    metrics=$(bash "$MONITOR_SCRIPT")
 
     local retrans drops squeeze current_cc current_rmem current_backlog
     retrans=$(get_json_value "$metrics" "retransmits")
@@ -273,8 +273,7 @@ show_status
 log_msg "INFO" "=== Auto-Tuner Started ==="
 
 # Lấy metrics ban đầu làm baseline cho delta
-initial_metrics=$("$MONITOR_SCRIPT")
-PREV_RETRANS=$(get_json_value "$initial_metrics" "retransmits")
+    initial_metrics=$(bash "$MONITOR_SCRIPT")
 PREV_DROPS=$(get_json_value "$initial_metrics" "drops")
 PREV_SQUEEZE=$(get_json_value "$initial_metrics" "time_squeeze")
 

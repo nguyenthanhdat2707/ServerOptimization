@@ -1523,3 +1523,214 @@ net.ipv4.tcp_congestion_control = bbr
 [2025-12-20 11:18:02] [MONITOR] retrans_delta=1, drops_delta=0, squeeze_delta=0
 [2025-12-20 11:18:12] [MONITOR] retrans_delta=2, drops_delta=0, squeeze_delta=0
 [2025-12-20 11:18:22] [INFO] Auto-tuner stopped
+[2026-05-01 18:33:10] [INFO] === Auto-Tuner Started ===
+[2026-05-01 18:33:17] [INFO] === Auto-Tuner Started ===
+[2026-05-01 18:33:33] [INFO] === Auto-Tuner Started ===
+[2026-05-01 18:37:51] [INFO] === Auto-Tuner Started ===
+[2026-05-01 18:37:51] [INFO] Initial counters: retrans=0, drops=0, squeeze=0
+[2026-05-01 18:37:51] [MONITOR] retrans_delta=408, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:37:51] [ALERT] High retransmits: 408 (threshold: 50)
+[2026-05-01 18:37:51] [TUNING] net.core.rmem_max = 67108864 (Reason: high retransmits)
+net.core.rmem_max = 67108864
+[2026-05-01 18:37:51] [SUCCESS] Applied net.core.rmem_max
+[2026-05-01 18:37:51] [TUNING] net.core.wmem_max = 67108864 (Reason: high retransmits)
+net.core.wmem_max = 67108864
+[2026-05-01 18:37:51] [SUCCESS] Applied net.core.wmem_max
+[2026-05-01 18:37:51] [TUNING] net.ipv4.tcp_rmem = 4096 1048576 67108864 (Reason: high retransmits)
+net.ipv4.tcp_rmem = 4096 1048576 67108864
+[2026-05-01 18:37:51] [SUCCESS] Applied net.ipv4.tcp_rmem
+[2026-05-01 18:37:51] [TUNING] net.ipv4.tcp_wmem = 4096 1048576 67108864 (Reason: high retransmits)
+net.ipv4.tcp_wmem = 4096 1048576 67108864
+[2026-05-01 18:37:51] [SUCCESS] Applied net.ipv4.tcp_wmem
+[2026-05-01 18:37:51] [TUNING] net.core.default_qdisc = fq (Reason: BBR requirement)
+net.core.default_qdisc = fq
+[2026-05-01 18:37:51] [SUCCESS] Applied net.core.default_qdisc
+[2026-05-01 18:37:51] [TUNING] net.ipv4.tcp_congestion_control = bbr (Reason: high retransmits)
+net.ipv4.tcp_congestion_control = bbr
+[2026-05-01 18:37:51] [SUCCESS] Applied net.ipv4.tcp_congestion_control
+[2026-05-01 18:38:06] [MONITOR] retrans_delta=2, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:38:11] [MONITOR] retrans_delta=1, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:38:27] [MONITOR] retrans_delta=1, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:38:32] [MONITOR] retrans_delta=134, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:38:32] [ALERT] High retransmits: 134 (threshold: 50)
+[2026-05-01 18:38:32] [TUNING] net.core.rmem_max = 67108864 (Reason: high retransmits)
+net.core.rmem_max = 67108864
+[2026-05-01 18:38:32] [SUCCESS] Applied net.core.rmem_max
+[2026-05-01 18:38:32] [TUNING] net.core.wmem_max = 67108864 (Reason: high retransmits)
+net.core.wmem_max = 67108864
+[2026-05-01 18:38:32] [SUCCESS] Applied net.core.wmem_max
+[2026-05-01 18:38:32] [TUNING] net.ipv4.tcp_rmem = 4096 1048576 67108864 (Reason: high retransmits)
+net.ipv4.tcp_rmem = 4096 1048576 67108864
+[2026-05-01 18:38:32] [SUCCESS] Applied net.ipv4.tcp_rmem
+[2026-05-01 18:38:32] [TUNING] net.ipv4.tcp_wmem = 4096 1048576 67108864 (Reason: high retransmits)
+net.ipv4.tcp_wmem = 4096 1048576 67108864
+[2026-05-01 18:38:32] [SUCCESS] Applied net.ipv4.tcp_wmem
+[2026-05-01 18:38:32] [TUNING] net.core.default_qdisc = fq (Reason: BBR requirement)
+net.core.default_qdisc = fq
+[2026-05-01 18:38:32] [SUCCESS] Applied net.core.default_qdisc
+[2026-05-01 18:38:32] [TUNING] net.ipv4.tcp_congestion_control = bbr (Reason: high retransmits)
+net.ipv4.tcp_congestion_control = bbr
+[2026-05-01 18:38:32] [SUCCESS] Applied net.ipv4.tcp_congestion_control
+[2026-05-01 18:38:37] [MONITOR] retrans_delta=74, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:38:37] [ALERT] High retransmits: 74 (threshold: 50)
+[2026-05-01 18:38:42] [MONITOR] retrans_delta=51, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:38:42] [ALERT] High retransmits: 51 (threshold: 50)
+[2026-05-01 18:38:47] [MONITOR] retrans_delta=38, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:38:52] [MONITOR] retrans_delta=518, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:38:52] [ALERT] High retransmits: 518 (threshold: 50)
+[2026-05-01 18:38:57] [MONITOR] retrans_delta=1100, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:38:57] [ALERT] High retransmits: 1100 (threshold: 50)
+[2026-05-01 18:39:02] [MONITOR] retrans_delta=1086, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:39:02] [ALERT] High retransmits: 1086 (threshold: 50)
+[2026-05-01 18:39:07] [MONITOR] retrans_delta=491, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:39:07] [ALERT] High retransmits: 491 (threshold: 50)
+[2026-05-01 18:39:12] [MONITOR] retrans_delta=639, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:39:12] [ALERT] High retransmits: 639 (threshold: 50)
+[2026-05-01 18:39:17] [MONITOR] retrans_delta=1059, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:39:17] [ALERT] High retransmits: 1059 (threshold: 50)
+[2026-05-01 18:39:22] [MONITOR] retrans_delta=1007, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:39:22] [ALERT] High retransmits: 1007 (threshold: 50)
+[2026-05-01 18:39:27] [MONITOR] retrans_delta=326, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:39:27] [ALERT] High retransmits: 326 (threshold: 50)
+[2026-05-01 18:39:32] [MONITOR] retrans_delta=850, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:39:32] [ALERT] High retransmits: 850 (threshold: 50)
+[2026-05-01 18:39:37] [MONITOR] retrans_delta=1198, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:39:37] [ALERT] High retransmits: 1198 (threshold: 50)
+[2026-05-01 18:39:42] [MONITOR] retrans_delta=1067, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:39:42] [ALERT] High retransmits: 1067 (threshold: 50)
+[2026-05-01 18:39:47] [MONITOR] retrans_delta=134, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:39:47] [ALERT] High retransmits: 134 (threshold: 50)
+[2026-05-01 18:39:52] [MONITOR] retrans_delta=1913, drops_delta=0, squeeze_delta=0
+[2026-05-01 18:39:52] [ALERT] High retransmits: 1913 (threshold: 50)
+[2026-05-01 18:39:53] [INFO] Auto-tuner stopped
+[2026-05-27 20:20:24] [INFO] === Auto-Tuner Started ===
+[2026-05-27 20:20:24] [INFO] Initial counters: retrans=0, drops=0, squeeze=0
+[2026-05-27 20:20:24] [MONITOR] retrans_delta=507, drops_delta=0, squeeze_delta=0
+[2026-05-27 20:20:24] [ALERT] High retransmits: 507 (threshold: 50)
+[2026-05-27 20:20:24] [TUNING] net.core.rmem_max = 67108864 (Reason: high retransmits)
+net.core.rmem_max = 67108864
+[2026-05-27 20:20:24] [SUCCESS] Applied net.core.rmem_max
+[2026-05-27 20:20:24] [TUNING] net.core.wmem_max = 67108864 (Reason: high retransmits)
+net.core.wmem_max = 67108864
+[2026-05-27 20:20:24] [SUCCESS] Applied net.core.wmem_max
+[2026-05-27 20:20:24] [TUNING] net.ipv4.tcp_rmem = 4096 1048576 67108864 (Reason: high retransmits)
+net.ipv4.tcp_rmem = 4096 1048576 67108864
+[2026-05-27 20:20:24] [SUCCESS] Applied net.ipv4.tcp_rmem
+[2026-05-27 20:20:24] [TUNING] net.ipv4.tcp_wmem = 4096 1048576 67108864 (Reason: high retransmits)
+net.ipv4.tcp_wmem = 4096 1048576 67108864
+[2026-05-27 20:20:24] [SUCCESS] Applied net.ipv4.tcp_wmem
+[2026-05-27 20:20:24] [TUNING] net.core.default_qdisc = fq (Reason: BBR requirement)
+net.core.default_qdisc = fq
+[2026-05-27 20:20:24] [SUCCESS] Applied net.core.default_qdisc
+[2026-05-27 20:20:24] [TUNING] net.ipv4.tcp_congestion_control = bbr (Reason: high retransmits)
+net.ipv4.tcp_congestion_control = bbr
+[2026-05-27 20:20:24] [SUCCESS] Applied net.ipv4.tcp_congestion_control
+[2026-05-27 20:20:34] [MONITOR] retrans_delta=19, drops_delta=0, squeeze_delta=0
+[2026-05-27 20:20:39] [MONITOR] retrans_delta=99, drops_delta=0, squeeze_delta=1
+[2026-05-27 20:20:39] [ALERT] High retransmits: 99 (threshold: 50)
+[2026-05-27 20:20:39] [TUNING] net.core.rmem_max = 67108864 (Reason: high retransmits)
+net.core.rmem_max = 67108864
+[2026-05-27 20:20:39] [SUCCESS] Applied net.core.rmem_max
+[2026-05-27 20:20:39] [TUNING] net.core.wmem_max = 67108864 (Reason: high retransmits)
+net.core.wmem_max = 67108864
+[2026-05-27 20:20:39] [SUCCESS] Applied net.core.wmem_max
+[2026-05-27 20:20:39] [TUNING] net.ipv4.tcp_rmem = 4096 1048576 67108864 (Reason: high retransmits)
+net.ipv4.tcp_rmem = 4096 1048576 67108864
+[2026-05-27 20:20:39] [SUCCESS] Applied net.ipv4.tcp_rmem
+[2026-05-27 20:20:39] [TUNING] net.ipv4.tcp_wmem = 4096 1048576 67108864 (Reason: high retransmits)
+net.ipv4.tcp_wmem = 4096 1048576 67108864
+[2026-05-27 20:20:39] [SUCCESS] Applied net.ipv4.tcp_wmem
+[2026-05-27 20:20:39] [TUNING] net.core.default_qdisc = fq (Reason: BBR requirement)
+net.core.default_qdisc = fq
+[2026-05-27 20:20:39] [SUCCESS] Applied net.core.default_qdisc
+[2026-05-27 20:20:39] [TUNING] net.ipv4.tcp_congestion_control = bbr (Reason: high retransmits)
+net.ipv4.tcp_congestion_control = bbr
+[2026-05-27 20:20:39] [SUCCESS] Applied net.ipv4.tcp_congestion_control
+[2026-05-27 20:20:44] [MONITOR] retrans_delta=53, drops_delta=0, squeeze_delta=0
+[2026-05-27 20:20:44] [ALERT] High retransmits: 53 (threshold: 50)
+[2026-05-27 20:20:49] [MONITOR] retrans_delta=44, drops_delta=0, squeeze_delta=0
+[2026-05-27 20:20:54] [MONITOR] retrans_delta=243, drops_delta=0, squeeze_delta=0
+[2026-05-27 20:20:54] [ALERT] High retransmits: 243 (threshold: 50)
+[2026-05-27 20:20:59] [MONITOR] retrans_delta=1141, drops_delta=0, squeeze_delta=0
+[2026-05-27 20:20:59] [ALERT] High retransmits: 1141 (threshold: 50)
+[2026-05-27 20:21:04] [MONITOR] retrans_delta=1028, drops_delta=0, squeeze_delta=1
+[2026-05-27 20:21:04] [ALERT] High retransmits: 1028 (threshold: 50)
+[2026-05-27 20:21:10] [MONITOR] retrans_delta=738, drops_delta=0, squeeze_delta=1
+[2026-05-27 20:21:10] [ALERT] High retransmits: 738 (threshold: 50)
+[2026-05-27 20:21:15] [MONITOR] retrans_delta=412, drops_delta=0, squeeze_delta=0
+[2026-05-27 20:21:15] [ALERT] High retransmits: 412 (threshold: 50)
+[2026-05-27 20:21:15] [INFO] Auto-tuner stopped
+[2026-05-28 08:38:13] [INFO] === Auto-Tuner Started ===
+[2026-05-28 08:38:13] [INFO] Initial counters: retrans=0, drops=0, squeeze=0
+[2026-05-28 08:38:13] [MONITOR] retrans_delta=4313, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:38:13] [ALERT] High retransmits: 4313 (threshold: 50)
+[2026-05-28 08:38:13] [TUNING] net.core.rmem_max = 67108864 (Reason: high retransmits)
+net.core.rmem_max = 67108864
+[2026-05-28 08:38:13] [SUCCESS] Applied net.core.rmem_max
+[2026-05-28 08:38:13] [TUNING] net.core.wmem_max = 67108864 (Reason: high retransmits)
+net.core.wmem_max = 67108864
+[2026-05-28 08:38:13] [SUCCESS] Applied net.core.wmem_max
+[2026-05-28 08:38:13] [TUNING] net.ipv4.tcp_rmem = 4096 1048576 67108864 (Reason: high retransmits)
+net.ipv4.tcp_rmem = 4096 1048576 67108864
+[2026-05-28 08:38:13] [SUCCESS] Applied net.ipv4.tcp_rmem
+[2026-05-28 08:38:13] [TUNING] net.ipv4.tcp_wmem = 4096 1048576 67108864 (Reason: high retransmits)
+net.ipv4.tcp_wmem = 4096 1048576 67108864
+[2026-05-28 08:38:13] [SUCCESS] Applied net.ipv4.tcp_wmem
+[2026-05-28 08:38:13] [TUNING] net.core.default_qdisc = fq (Reason: BBR requirement)
+net.core.default_qdisc = fq
+[2026-05-28 08:38:14] [SUCCESS] Applied net.core.default_qdisc
+[2026-05-28 08:38:14] [TUNING] net.ipv4.tcp_congestion_control = bbr (Reason: high retransmits)
+net.ipv4.tcp_congestion_control = bbr
+[2026-05-28 08:38:14] [SUCCESS] Applied net.ipv4.tcp_congestion_control
+[2026-05-28 08:38:24] [MONITOR] retrans_delta=67, drops_delta=0, squeeze_delta=1
+[2026-05-28 08:38:24] [ALERT] High retransmits: 67 (threshold: 50)
+[2026-05-28 08:38:24] [TUNING] net.core.rmem_max = 67108864 (Reason: high retransmits)
+net.core.rmem_max = 67108864
+[2026-05-28 08:38:24] [SUCCESS] Applied net.core.rmem_max
+[2026-05-28 08:38:24] [TUNING] net.core.wmem_max = 67108864 (Reason: high retransmits)
+net.core.wmem_max = 67108864
+[2026-05-28 08:38:24] [SUCCESS] Applied net.core.wmem_max
+[2026-05-28 08:38:24] [TUNING] net.ipv4.tcp_rmem = 4096 1048576 67108864 (Reason: high retransmits)
+net.ipv4.tcp_rmem = 4096 1048576 67108864
+[2026-05-28 08:38:24] [SUCCESS] Applied net.ipv4.tcp_rmem
+[2026-05-28 08:38:24] [TUNING] net.ipv4.tcp_wmem = 4096 1048576 67108864 (Reason: high retransmits)
+net.ipv4.tcp_wmem = 4096 1048576 67108864
+[2026-05-28 08:38:24] [SUCCESS] Applied net.ipv4.tcp_wmem
+[2026-05-28 08:38:24] [TUNING] net.core.default_qdisc = fq (Reason: BBR requirement)
+net.core.default_qdisc = fq
+[2026-05-28 08:38:24] [SUCCESS] Applied net.core.default_qdisc
+[2026-05-28 08:38:24] [TUNING] net.ipv4.tcp_congestion_control = bbr (Reason: high retransmits)
+net.ipv4.tcp_congestion_control = bbr
+[2026-05-28 08:38:24] [SUCCESS] Applied net.ipv4.tcp_congestion_control
+[2026-05-28 08:38:29] [MONITOR] retrans_delta=83, drops_delta=0, squeeze_delta=1
+[2026-05-28 08:38:29] [ALERT] High retransmits: 83 (threshold: 50)
+[2026-05-28 08:38:34] [MONITOR] retrans_delta=59, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:38:34] [ALERT] High retransmits: 59 (threshold: 50)
+[2026-05-28 08:38:39] [MONITOR] retrans_delta=27, drops_delta=0, squeeze_delta=1
+[2026-05-28 08:38:44] [MONITOR] retrans_delta=433, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:38:44] [ALERT] High retransmits: 433 (threshold: 50)
+[2026-05-28 08:38:49] [MONITOR] retrans_delta=959, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:38:49] [ALERT] High retransmits: 959 (threshold: 50)
+[2026-05-28 08:38:54] [MONITOR] retrans_delta=1077, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:38:54] [ALERT] High retransmits: 1077 (threshold: 50)
+[2026-05-28 08:38:59] [MONITOR] retrans_delta=411, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:38:59] [ALERT] High retransmits: 411 (threshold: 50)
+[2026-05-28 08:39:04] [MONITOR] retrans_delta=621, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:39:04] [ALERT] High retransmits: 621 (threshold: 50)
+[2026-05-28 08:39:09] [MONITOR] retrans_delta=1047, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:39:09] [ALERT] High retransmits: 1047 (threshold: 50)
+[2026-05-28 08:39:15] [MONITOR] retrans_delta=978, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:39:15] [ALERT] High retransmits: 978 (threshold: 50)
+[2026-05-28 08:39:20] [MONITOR] retrans_delta=159, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:39:20] [ALERT] High retransmits: 159 (threshold: 50)
+[2026-05-28 08:39:25] [MONITOR] retrans_delta=784, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:39:25] [ALERT] High retransmits: 784 (threshold: 50)
+[2026-05-28 08:39:30] [MONITOR] retrans_delta=1107, drops_delta=0, squeeze_delta=1
+[2026-05-28 08:39:30] [ALERT] High retransmits: 1107 (threshold: 50)
+[2026-05-28 08:39:35] [MONITOR] retrans_delta=1004, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:39:35] [ALERT] High retransmits: 1004 (threshold: 50)
+[2026-05-28 08:39:40] [MONITOR] retrans_delta=93, drops_delta=0, squeeze_delta=0
+[2026-05-28 08:39:40] [ALERT] High retransmits: 93 (threshold: 50)
+[2026-05-28 08:39:45] [MONITOR] retrans_delta=1184, drops_delta=0, squeeze_delta=1
+[2026-05-28 08:39:45] [ALERT] High retransmits: 1184 (threshold: 50)
+[2026-05-28 08:39:48] [INFO] Auto-tuner stopped

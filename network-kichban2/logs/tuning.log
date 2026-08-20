@@ -1510,3 +1510,181 @@
 [2025-12-19 17:22:20] [MONITOR] conns=28 (estab=28, syn=0, inuse=32, tw=0) | Level: current=1, target=1
 [2025-12-19 17:22:25] [MONITOR] conns=27 (estab=27, syn=0, inuse=31, tw=1) | Level: current=1, target=1
 [2025-12-19 17:22:27] [INFO] Auto-tuner stopped
+[2026-05-01 18:40:38] [INFO] === High Connection Auto-Tuner Started ===
+[2026-05-01 18:40:38] [INFO] Starting at Level 1
+[2026-05-01 18:40:38] [TUNING] Applying Level 1 (initial baseline)
+[2026-05-01 18:40:38] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2026-05-01 18:40:56] [INFO] === High Connection Auto-Tuner Started ===
+[2026-05-01 18:40:56] [INFO] Starting at Level 1
+[2026-05-01 18:40:56] [TUNING] Applying Level 1 (initial baseline)
+[2026-05-01 18:40:56] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2026-05-01 18:43:22] [INFO] === High Connection Auto-Tuner Started ===
+[2026-05-01 18:43:22] [INFO] Starting at Level 1
+[2026-05-01 18:43:22] [TUNING] Applying Level 1 (initial baseline)
+[2026-05-01 18:43:22] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2026-05-01 18:43:22] [INFO] Init counters: listen_overflows=0 listen_drops=0
+[2026-05-01 18:43:22] [MONITOR] conns=11 (estab=11, syn=0, inuse=22, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:23] [INFO] === High Connection Auto-Tuner Started ===
+[2026-05-01 18:43:23] [INFO] Starting at Level 1
+[2026-05-01 18:43:23] [TUNING] Applying Level 1 (initial baseline)
+[2026-05-01 18:43:23] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2026-05-01 18:43:23] [INFO] Init counters: listen_overflows=0 listen_drops=0
+[2026-05-01 18:43:23] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:27] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:29] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:32] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:34] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:37] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:39] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:42] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:44] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:47] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:49] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:52] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:54] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:57] [MONITOR] conns=12 (estab=12, syn=0, inuse=21, tw=1) | Level: current=1, target=1
+[2026-05-01 18:43:59] [MONITOR] conns=12 (estab=12, syn=0, inuse=23, tw=0) | Level: current=1, target=1
+[2026-05-01 18:44:03] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:44:04] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:44:08] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:44:09] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:44:13] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:44:14] [MONITOR] conns=10 (estab=10, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:44:18] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:19] [MONITOR] conns=11 (estab=11, syn=0, inuse=21, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:23] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:24] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:28] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:29] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:33] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:34] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:38] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:39] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:43] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:44] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:48] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:49] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:53] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:54] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:58] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:44:59] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:45:03] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:45:04] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:45:08] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=1) | Level: current=1, target=1
+[2026-05-01 18:45:09] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=1) | Level: current=1, target=1
+[2026-05-01 18:45:13] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=1) | Level: current=1, target=1
+[2026-05-01 18:45:14] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=1) | Level: current=1, target=1
+[2026-05-01 18:45:18] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=0) | Level: current=1, target=1
+[2026-05-01 18:45:20] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=0) | Level: current=1, target=1
+[2026-05-01 18:45:23] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=0) | Level: current=1, target=1
+[2026-05-01 18:45:25] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=0) | Level: current=1, target=1
+[2026-05-01 18:45:28] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=0) | Level: current=1, target=1
+[2026-05-01 18:45:30] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=0) | Level: current=1, target=1
+[2026-05-01 18:45:33] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=0) | Level: current=1, target=1
+[2026-05-01 18:45:35] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=0) | Level: current=1, target=1
+[2026-05-01 18:45:38] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=0) | Level: current=1, target=1
+[2026-05-01 18:45:40] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=0) | Level: current=1, target=1
+[2026-05-01 18:45:43] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=0) | Level: current=1, target=1
+[2026-05-01 18:45:45] [MONITOR] conns=10 (estab=10, syn=0, inuse=19, tw=0) | Level: current=1, target=1
+[2026-05-01 18:45:48] [MONITOR] conns=21 (estab=21, syn=0, inuse=33, tw=6) | Level: current=1, target=1
+[2026-05-01 18:45:50] [MONITOR] conns=24 (estab=24, syn=0, inuse=33, tw=13) | Level: current=1, target=1
+[2026-05-01 18:45:54] [MONITOR] conns=22 (estab=22, syn=0, inuse=34, tw=15) | Level: current=1, target=1
+[2026-05-01 18:45:55] [MONITOR] conns=21 (estab=21, syn=0, inuse=30, tw=18) | Level: current=1, target=1
+[2026-05-01 18:45:59] [MONITOR] conns=23 (estab=23, syn=0, inuse=32, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:00] [MONITOR] conns=23 (estab=23, syn=0, inuse=32, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:04] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:05] [MONITOR] conns=23 (estab=23, syn=0, inuse=32, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:09] [MONITOR] conns=24 (estab=24, syn=0, inuse=33, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:10] [MONITOR] conns=24 (estab=24, syn=0, inuse=33, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:14] [MONITOR] conns=23 (estab=23, syn=0, inuse=32, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:15] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:19] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:20] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:24] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:25] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:29] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:30] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:34] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:35] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:39] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:40] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:44] [MONITOR] conns=21 (estab=21, syn=0, inuse=30, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:45] [MONITOR] conns=21 (estab=21, syn=0, inuse=30, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:49] [MONITOR] conns=21 (estab=21, syn=0, inuse=30, tw=18) | Level: current=1, target=1
+[2026-05-01 18:46:50] [MONITOR] conns=21 (estab=21, syn=0, inuse=30, tw=5) | Level: current=1, target=1
+[2026-05-01 18:46:54] [MONITOR] conns=23 (estab=23, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2026-05-01 18:46:55] [MONITOR] conns=23 (estab=23, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2026-05-01 18:46:59] [MONITOR] conns=23 (estab=23, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2026-05-01 18:47:00] [MONITOR] conns=23 (estab=23, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2026-05-01 18:47:04] [MONITOR] conns=23 (estab=23, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2026-05-01 18:47:05] [MONITOR] conns=23 (estab=23, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2026-05-01 18:47:09] [MONITOR] conns=22 (estab=22, syn=0, inuse=32, tw=0) | Level: current=1, target=1
+[2026-05-01 18:47:11] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:14] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:16] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:19] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:21] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:24] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:26] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:29] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:31] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:34] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:36] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:40] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:41] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:45] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:46] [MONITOR] conns=22 (estab=22, syn=0, inuse=32, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:50] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:51] [MONITOR] conns=22 (estab=22, syn=0, inuse=31, tw=1) | Level: current=1, target=1
+[2026-05-01 18:47:52] [INFO] Auto-tuner stopped
+[2026-05-01 18:47:53] [INFO] Auto-tuner stopped
+[2026-05-01 18:53:41] [INFO] === High Connection Auto-Tuner Started ===
+[2026-05-01 18:53:41] [INFO] Starting at Level 1
+[2026-05-01 18:53:41] [TUNING] Applying Level 1 (initial baseline)
+[2026-05-01 18:53:41] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2026-05-01 18:53:41] [INFO] Init counters: listen_overflows=0 listen_drops=0
+[2026-05-01 18:53:41] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:53:46] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:53:51] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:53:57] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=2) | Level: current=1, target=1
+[2026-05-01 18:54:02] [MONITOR] conns=11 (estab=11, syn=0, inuse=20, tw=1) | Level: current=1, target=1
+[2026-05-01 18:54:04] [INFO] Auto-tuner stopped
+[2026-05-01 18:56:50] [INFO] === High Connection Auto-Tuner Started ===
+[2026-05-01 18:56:50] [INFO] Starting at Level 1
+[2026-05-01 18:56:50] [TUNING] Applying Level 1 (initial baseline)
+[2026-05-01 18:56:50] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2026-05-01 18:56:50] [INFO] Init counters: listen_overflows=4276 listen_drops=4276
+[2026-05-01 18:56:50] [MONITOR] conns=543 (estab=539, syn=4, inuse=605, tw=16118) | Level: current=1, target=1
+[2026-05-01 18:56:50] [ALERT] Listen queue issue: overflows+=258 drops+=258 -> scale up
+[2026-05-01 18:56:50] [TUNING] Applying Level 2 (listen_overflows+=258 listen_drops+=258)
+[2026-05-01 18:56:50] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2026-05-01 18:56:55] [MONITOR] conns=419 (estab=414, syn=5, inuse=535, tw=23650) | Level: current=2, target=1
+[2026-05-01 18:56:55] [STABLE] Below threshold (419 < 700), stable_count=1/6
+[2026-05-01 18:56:55] [ALERT] Listen queue issue: overflows+=1634 drops+=1634 -> scale up
+[2026-05-01 18:56:55] [TUNING] Applying Level 3 (listen_overflows+=1634 listen_drops+=1634)
+[2026-05-01 18:56:55] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2026-05-01 18:56:57] [INFO] Auto-tuner stopped
+[2026-05-01 18:57:01] [INFO] === High Connection Auto-Tuner Started ===
+[2026-05-01 18:57:01] [INFO] Starting at Level 1
+[2026-05-01 18:57:01] [TUNING] Applying Level 1 (initial baseline)
+[2026-05-01 18:57:01] [SUCCESS] Level 1 applied - somaxconn=4096, fin_timeout=60
+[2026-05-01 18:57:01] [INFO] Init counters: listen_overflows=7426 listen_drops=7426
+[2026-05-01 18:57:02] [MONITOR] conns=430 (estab=424, syn=6, inuse=547, tw=29233) | Level: current=1, target=1
+[2026-05-01 18:57:02] [ALERT] Listen queue issue: overflows+=10 drops+=10 -> scale up
+[2026-05-01 18:57:02] [TUNING] Applying Level 2 (listen_overflows+=10 listen_drops+=10)
+[2026-05-01 18:57:02] [SUCCESS] Level 2 applied - somaxconn=16384, fin_timeout=45
+[2026-05-01 18:57:07] [MONITOR] conns=432 (estab=430, syn=2, inuse=535, tw=30649) | Level: current=2, target=1
+[2026-05-01 18:57:07] [STABLE] Below threshold (432 < 700), stable_count=1/6
+[2026-05-01 18:57:07] [ALERT] Listen queue issue: overflows+=1131 drops+=1131 -> scale up
+[2026-05-01 18:57:07] [TUNING] Applying Level 3 (listen_overflows+=1131 listen_drops+=1131)
+[2026-05-01 18:57:07] [SUCCESS] Level 3 applied - somaxconn=32768, fin_timeout=30
+[2026-05-01 18:57:12] [MONITOR] conns=430 (estab=426, syn=4, inuse=533, tw=31599) | Level: current=3, target=1
+[2026-05-01 18:57:12] [STABLE] Below threshold (430 < 3500), stable_count=1/6
+[2026-05-01 18:57:12] [ALERT] Listen queue issue: overflows+=876 drops+=876 -> scale up
+[2026-05-01 18:57:12] [TUNING] Applying Level 4 (listen_overflows+=876 listen_drops+=876)
+[2026-05-01 18:57:12] [SUCCESS] Level 4 applied - somaxconn=49152, fin_timeout=20
+[2026-05-01 18:57:17] [MONITOR] conns=14 (estab=14, syn=0, inuse=400, tw=32330) | Level: current=4, target=1
+[2026-05-01 18:57:17] [STABLE] Below threshold (14 < 10500), stable_count=1/6
+[2026-05-01 18:57:17] [ALERT] Listen queue issue: overflows+=805 drops+=805 -> scale up
+[2026-05-01 18:57:17] [TUNING] Applying Level 5 (listen_overflows+=805 listen_drops+=805)
+[2026-05-01 18:57:17] [SUCCESS] Level 5 applied - somaxconn=65535, fin_timeout=15

@@ -127,7 +127,7 @@ get_scale_down_threshold() {
 
 init_counters() {
   local metrics
-  metrics=$("$MONITOR_SCRIPT")
+  metrics=$(bash "$MONITOR_SCRIPT")
   PREV_LISTEN_OVERFLOWS=$(get_json_value "$metrics" "listen_overflows")
   PREV_LISTEN_DROPS=$(get_json_value "$metrics" "listen_drops")
   log_msg "INFO" "Init counters: listen_overflows=$PREV_LISTEN_OVERFLOWS listen_drops=$PREV_LISTEN_DROPS"
@@ -135,7 +135,7 @@ init_counters() {
 
 check_and_tune() {
   local metrics
-  metrics=$("$MONITOR_SCRIPT")
+  metrics=$(bash "$MONITOR_SCRIPT")
 
   local tcp_estab syn_recv time_wait tcp_inuse listen_overflows listen_drops
   tcp_estab=$(get_json_value "$metrics" "tcp_established")
